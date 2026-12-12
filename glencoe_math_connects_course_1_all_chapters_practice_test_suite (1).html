@@ -1,0 +1,1621 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Glencoe Math Connects, Course 1 — All Chapters Practice Test Suite</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: linear-gradient(135deg, #eaf2ff 0%, #f8fbff 100%);
+      background-attachment: fixed;
+      color: #0f172a;
+      min-height: 100vh;
+      padding: 24px 16px 48px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .app-shell {
+      width: 100%;
+      max-width: 680px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    /* Clean Blue-Tinted Top Header Banner */
+    .hero-banner {
+      background: #ffffff;
+      color: #0f172a;
+      border-radius: 18px;
+      padding: 16px 20px;
+      box-shadow: 0 4px 20px rgba(37, 99, 235, 0.08);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      border: 1px solid #dbeafe;
+    }
+
+    .hero-title-wrap h1 {
+      margin: 0;
+      font-size: 1.15rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: #1e3a8a;
+    }
+
+    .hero-title-wrap p {
+      margin: 3px 0 0;
+      font-size: 0.82rem;
+      color: #64748b;
+      font-weight: 500;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .pill-btn {
+      border: 1px solid #cbd5e1;
+      border-radius: 10px;
+      padding: 7px 13px;
+      font-family: inherit;
+      font-size: 0.8rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: background 0.15s ease, border-color 0.15s ease;
+    }
+
+    .pill-btn:hover {
+      border-color: #94a3b8;
+    }
+
+    .pill-btn-glass {
+      background: #eff6ff;
+      color: #1d4ed8;
+      border-color: #bfdbfe;
+    }
+
+    .pill-btn-glass:hover {
+      background: #dbeafe;
+    }
+
+    .pill-btn-white {
+      background: #f1f5f9;
+      color: #475569;
+      border-color: #cbd5e1;
+    }
+
+    .pill-btn-white:hover {
+      background: #e2e8f0;
+      color: #0f172a;
+    }
+
+    /* Main Centered White Card */
+    .main-card {
+      background: #ffffff;
+      border-radius: 20px;
+      box-shadow: 0 10px 30px rgba(15, 23, 42, 0.07);
+      border: 1px solid #dbeafe;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .rainbow-bar {
+      height: 5px;
+      width: 100%;
+      background: #2563eb;
+    }
+
+    .card-inner {
+      padding: 26px 28px 30px;
+    }
+
+    @media (max-width: 540px) {
+      .card-inner {
+        padding: 20px 16px 24px;
+      }
+      .hero-banner {
+        padding: 14px 16px;
+      }
+    }
+
+    /* Mandatory Sign-In Gate */
+    .auth-gate-box {
+      max-width: 440px;
+      margin: 4px auto;
+    }
+
+    .auth-gate-header {
+      text-align: center;
+      margin-bottom: 18px;
+    }
+
+    .auth-lock-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #eff6ff;
+      color: #2563eb;
+      border: 1px solid #bfdbfe;
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+
+    .auth-gate-header h2 {
+      margin: 0 0 6px;
+      font-size: 1.32rem;
+      font-weight: 800;
+      color: #0f172a;
+    }
+
+    .auth-gate-header p {
+      margin: 0;
+      font-size: 0.88rem;
+      color: #64748b;
+      line-height: 1.48;
+      font-weight: 500;
+    }
+
+    .auth-mode-tabs {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      background: #f1f5f9;
+      padding: 4px;
+      border-radius: 12px;
+      border: 1px solid #e2e8f0;
+      margin-bottom: 16px;
+    }
+
+    .auth-mode-tab {
+      border: none;
+      background: transparent;
+      padding: 9px;
+      border-radius: 9px;
+      font-family: inherit;
+      font-size: 0.86rem;
+      font-weight: 700;
+      color: #64748b;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .auth-mode-tab.active {
+      background: #2563eb;
+      color: #ffffff;
+      box-shadow: 0 2px 6px rgba(37, 99, 235, 0.25);
+    }
+
+    .field-group {
+      margin-bottom: 14px;
+    }
+
+    .field-label {
+      display: block;
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: #334155;
+      margin-bottom: 6px;
+    }
+
+    .field-input {
+      width: 100%;
+      padding: 11px 14px;
+      border: 1.5px solid #cbd5e1;
+      border-radius: 11px;
+      font-family: inherit;
+      font-size: 0.95rem;
+      font-weight: 500;
+      color: #0f172a;
+      background: #ffffff;
+      outline: none;
+      transition: border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .field-input:focus {
+      border-color: #2563eb;
+      box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.14);
+    }
+
+    .field-input.input-error {
+      border-color: #dc2626;
+      background: #fef2f2;
+      box-shadow: 0 0 0 3px rgba(220, 38, 38, 0.12);
+    }
+
+    .pw-input-wrap {
+      position: relative;
+      display: flex;
+      align-items: center;
+    }
+
+    .pw-input-wrap .field-input {
+      padding-right: 76px;
+    }
+
+    .pw-eye-btn {
+      position: absolute;
+      right: 8px;
+      background: #f1f5f9;
+      border: 1px solid #cbd5e1;
+      color: #475569;
+      font-family: inherit;
+      font-size: 0.76rem;
+      font-weight: 700;
+      padding: 5px 10px;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    .pw-eye-btn:hover {
+      background: #e2e8f0;
+      color: #0f172a;
+    }
+
+    .alert-pill {
+      padding: 11px 14px;
+      border-radius: 12px;
+      font-size: 0.84rem;
+      font-weight: 600;
+      margin-bottom: 14px;
+    }
+
+    .alert-pill.error {
+      background: #fef2f2;
+      color: #991b1b;
+      border: 1px solid #fecaca;
+    }
+
+    .alert-pill.success {
+      background: #f0fdf4;
+      color: #166534;
+      border: 1px solid #bbf7d0;
+    }
+
+    .auth-chapter-preview {
+      margin-top: 20px;
+      padding-top: 16px;
+      border-top: 1px solid #e2e8f0;
+    }
+
+    .auth-chapter-preview-title {
+      font-size: 0.74rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: #64748b;
+      text-align: center;
+      margin-bottom: 10px;
+    }
+
+    .mini-chip-cloud {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 6px;
+    }
+
+    .mini-chip {
+      font-size: 0.74rem;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: #eff6ff;
+      color: #1d4ed8;
+      border: 1px solid #bfdbfe;
+    }
+
+    /* Chapter Selector Grid */
+    .hub-intro {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 16px;
+      padding: 12px 16px;
+      border-radius: 12px;
+      background: #eff6ff;
+      border: 1px solid #dbeafe;
+    }
+
+    .hub-intro h2 {
+      margin: 0;
+      font-size: 1.08rem;
+      font-weight: 800;
+      color: #1e3a8a;
+    }
+
+    .hub-intro span {
+      font-size: 0.82rem;
+      color: #2563eb;
+      font-weight: 700;
+    }
+
+    .chapter-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+    }
+
+    @media (max-width: 580px) {
+      .chapter-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .ch-card {
+      border-radius: 14px;
+      padding: 14px 16px;
+      background: #f8fbff;
+      border: 1.5px solid #dbeafe;
+      text-align: left;
+      cursor: pointer;
+      font-family: inherit;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 8px;
+      transition: transform 0.14s ease, border-color 0.14s ease, box-shadow 0.14s ease;
+    }
+
+    .ch-card:hover {
+      transform: translateY(-2px);
+      border-color: #2563eb;
+      background: #eff6ff;
+      box-shadow: 0 6px 16px rgba(37, 99, 235, 0.1);
+    }
+
+    .ch-card-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .ch-num-pill {
+      font-size: 0.74rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      padding: 3px 10px;
+      border-radius: 999px;
+      background: #2563eb;
+      color: #ffffff;
+    }
+
+    .ch-status-pill {
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: #ffffff;
+      color: #64748b;
+      border: 1px solid #cbd5e1;
+    }
+
+    .ch-status-pill.done {
+      background: #dcfce7;
+      color: #166534;
+      border-color: #86efac;
+    }
+
+    .ch-status-pill.prog {
+      background: #fef3c7;
+      color: #92400e;
+      border-color: #fcd34d;
+    }
+
+    .ch-title {
+      font-size: 0.96rem;
+      font-weight: 800;
+      color: #0f172a;
+      line-height: 1.3;
+    }
+
+    .ch-sub {
+      font-size: 0.79rem;
+      color: #64748b;
+      font-weight: 500;
+    }
+
+    /* Active Test Header & Progress */
+    .test-top-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .chapter-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      background: #2563eb;
+      color: #ffffff;
+    }
+
+    .type-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 5px 11px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+    }
+
+    .type-badge.vocab {
+      background: #eff6ff;
+      color: #1d4ed8;
+      border: 1px solid #bfdbfe;
+    }
+
+    .type-badge.skill {
+      background: #f1f5f9;
+      color: #475569;
+      border: 1px solid #cbd5e1;
+    }
+
+    .progress-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: #334155;
+      margin-bottom: 7px;
+    }
+
+    .progress-track {
+      width: 100%;
+      height: 10px;
+      background: #e2e8f0;
+      border-radius: 999px;
+      overflow: hidden;
+      margin-bottom: 14px;
+    }
+
+    .progress-fill {
+      height: 100%;
+      background: #2563eb;
+      border-radius: 999px;
+      transition: width 0.25s ease;
+    }
+
+    /* 1-20 Pill Navigator */
+    .pill-strip {
+      display: grid;
+      grid-template-columns: repeat(10, 1fr);
+      gap: 6px;
+      margin-bottom: 18px;
+    }
+
+    @media (max-width: 460px) {
+      .pill-strip {
+        grid-template-columns: repeat(5, 1fr);
+      }
+    }
+
+    .q-pill {
+      height: 32px;
+      border-radius: 8px;
+      border: 1.5px solid #cbd5e1;
+      background: #f8fafc;
+      color: #475569;
+      font-family: inherit;
+      font-size: 0.8rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.14s ease;
+    }
+
+    .q-pill:hover {
+      border-color: #2563eb;
+      background: #eff6ff;
+      color: #1d4ed8;
+    }
+
+    .q-pill.active {
+      border-color: #2563eb;
+      background: #2563eb;
+      color: #ffffff;
+    }
+
+    .q-pill.correct {
+      background: #dcfce7;
+      border-color: #16a34a;
+      color: #166534;
+    }
+
+    .q-pill.correct.active {
+      background: #16a34a;
+      color: #ffffff;
+    }
+
+    .q-pill.unsimplified {
+      background: #fef3c7;
+      border-color: #d97706;
+      color: #92400e;
+    }
+
+    .q-pill.unsimplified.active {
+      background: #d97706;
+      color: #ffffff;
+    }
+
+    .q-pill.incorrect {
+      background: #fee2e2;
+      border-color: #dc2626;
+      color: #991b1b;
+    }
+
+    .q-pill.incorrect.active {
+      background: #dc2626;
+      color: #ffffff;
+    }
+
+    /* Question Body */
+    .question-box {
+      background: #f8fbff;
+      border: 1.5px solid #dbeafe;
+      border-radius: 14px;
+      padding: 18px 20px;
+      margin-bottom: 16px;
+    }
+
+    .question-prompt {
+      font-size: 1.06rem;
+      font-weight: 700;
+      color: #0f172a;
+      line-height: 1.55;
+      margin: 0;
+    }
+
+    .vocab-term-highlight {
+      display: inline-block;
+      margin-top: 8px;
+      padding: 6px 14px;
+      border-radius: 10px;
+      background: #2563eb;
+      color: #ffffff;
+      font-size: 1.08rem;
+      font-weight: 800;
+    }
+
+    /* Stacked Fractions */
+    .frac {
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+      vertical-align: middle;
+      margin: 0 3px;
+      font-size: 0.92em;
+      line-height: 1.05;
+      font-weight: 700;
+    }
+
+    .frac .num {
+      border-bottom: 2px solid currentColor;
+      padding: 0 4px 2px;
+    }
+
+    .frac .den {
+      padding: 2px 4px 0;
+    }
+
+    /* Shuffled A-F Vocabulary Definition Bank */
+    .def-bank-box {
+      background: #f8fafc;
+      border: 1.5px solid #e2e8f0;
+      border-radius: 14px;
+      padding: 14px 16px;
+      margin-bottom: 16px;
+    }
+
+    .def-bank-title {
+      font-size: 0.76rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: #475569;
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .def-list {
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+
+    .def-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 10px;
+      padding: 8px 12px;
+      font-size: 0.87rem;
+      line-height: 1.42;
+      color: #1e293b;
+      font-weight: 500;
+    }
+
+    .def-letter {
+      flex-shrink: 0;
+      width: 24px;
+      height: 24px;
+      border-radius: 7px;
+      background: #2563eb;
+      color: #ffffff;
+      font-weight: 800;
+      font-size: 0.8rem;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* Answer Row */
+    .answer-row {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+
+    @media (max-width: 480px) {
+      .answer-row {
+        flex-direction: column;
+      }
+    }
+
+    .answer-input {
+      flex: 1;
+      padding: 12px 14px;
+      border: 1.5px solid #cbd5e1;
+      border-radius: 11px;
+      font-family: inherit;
+      font-size: 1rem;
+      font-weight: 600;
+      color: #0f172a;
+      background: #ffffff;
+      outline: none;
+      transition: border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .answer-input:focus {
+      border-color: #2563eb;
+      box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.14);
+    }
+
+    /* Feedback Banner */
+    .feedback-banner {
+      border-radius: 13px;
+      padding: 14px 16px;
+      margin-bottom: 16px;
+      border: 1.5px solid;
+      line-height: 1.48;
+      font-size: 0.9rem;
+    }
+
+    .feedback-banner.correct {
+      background: #f0fdf4;
+      border-color: #86efac;
+      color: #14532d;
+    }
+
+    .feedback-banner.unsimplified {
+      background: #fffbeb;
+      border-color: #fcd34d;
+      color: #78350f;
+    }
+
+    .feedback-banner.incorrect {
+      background: #fef2f2;
+      border-color: #fecaca;
+      color: #7f1d1d;
+    }
+
+    .fb-title {
+      font-weight: 800;
+      font-size: 0.95rem;
+      margin-bottom: 4px;
+    }
+
+    /* Navigation Row */
+    .nav-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      padding-top: 8px;
+      border-top: 1px solid #e2e8f0;
+    }
+
+    /* Buttons: Primary #2563eb & Secondary #64748b */
+    .btn {
+      border: none;
+      border-radius: 11px;
+      padding: 11px 18px;
+      font-family: inherit;
+      font-size: 0.92rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      transition: background 0.15s ease, transform 0.12s ease;
+    }
+
+    .btn:active {
+      transform: translateY(1px);
+    }
+
+    .btn:disabled {
+      opacity: 0.45;
+      cursor: not-allowed;
+      transform: none;
+    }
+
+    .btn-check {
+      background: #2563eb;
+      color: #ffffff;
+    }
+
+    .btn-check:hover:not(:disabled) {
+      background: #1d4ed8;
+    }
+
+    .btn-next {
+      background: #2563eb;
+      color: #ffffff;
+    }
+
+    .btn-next:hover:not(:disabled) {
+      background: #1d4ed8;
+    }
+
+    .btn-prev {
+      background: #64748b;
+      color: #ffffff;
+    }
+
+    .btn-prev:hover:not(:disabled) {
+      background: #475569;
+    }
+
+    .btn-outline-blue {
+      background: #eff6ff;
+      color: #2563eb;
+      border: 1.5px solid #bfdbfe;
+    }
+
+    .btn-outline-blue:hover {
+      background: #dbeafe;
+    }
+
+    .btn-sm {
+      padding: 6px 12px;
+      font-size: 0.8rem;
+      border-radius: 9px;
+    }
+
+    /* Results Screen */
+    .results-hero {
+      text-align: center;
+      padding: 10px 0 18px;
+    }
+
+    .score-ring {
+      width: 116px;
+      height: 116px;
+      border-radius: 50%;
+      background: #eff6ff;
+      border: 4px solid #2563eb;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 14px;
+    }
+
+    .score-ring .pct {
+      font-size: 1.65rem;
+      font-weight: 800;
+      color: #1d4ed8;
+      line-height: 1.1;
+    }
+
+    .score-ring .frac-lbl {
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: #64748b;
+      margin-top: 2px;
+    }
+
+    .results-hero h2 {
+      margin: 0 0 6px;
+      font-size: 1.3rem;
+      font-weight: 800;
+      color: #0f172a;
+    }
+
+    .results-hero p {
+      margin: 0;
+      font-size: 0.9rem;
+      color: #64748b;
+    }
+
+    .results-actions {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      margin: 16px 0 20px;
+    }
+
+    .all-correct-banner {
+      background: #f0fdf4;
+      border: 1.5px solid #86efac;
+      color: #166534;
+      padding: 14px 16px;
+      border-radius: 12px;
+      font-weight: 700;
+      text-align: center;
+    }
+
+    .missed-title {
+      font-size: 0.86rem;
+      font-weight: 800;
+      color: #991b1b;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      margin-bottom: 10px;
+    }
+
+    .missed-item {
+      background: #fef2f2;
+      border: 1px solid #fecaca;
+      border-radius: 12px;
+      padding: 12px 14px;
+      font-size: 0.86rem;
+      margin-bottom: 8px;
+      line-height: 1.45;
+    }
+
+    /* History Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.52);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      z-index: 50;
+    }
+
+    .modal-card {
+      background: #ffffff;
+      border-radius: 20px;
+      width: 100%;
+      max-width: 620px;
+      max-height: 86vh;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      border: 1px solid #dbeafe;
+      box-shadow: 0 20px 45px rgba(15, 23, 42, 0.22);
+    }
+
+    .modal-header {
+      padding: 16px 20px;
+      border-bottom: 1px solid #e2e8f0;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: #f8fbff;
+    }
+
+    .modal-header h3 {
+      margin: 0;
+      font-size: 1.05rem;
+      font-weight: 800;
+      color: #1e3a8a;
+    }
+
+    .modal-body {
+      padding: 18px 20px;
+      overflow-y: auto;
+    }
+
+    .history-stats-row {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+
+    .h-stat-card {
+      background: #f8fbff;
+      border: 1.5px solid #dbeafe;
+      border-radius: 12px;
+      padding: 12px;
+      text-align: center;
+    }
+
+    .h-stat-val {
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: #2563eb;
+    }
+
+    .h-stat-lbl {
+      font-size: 0.74rem;
+      font-weight: 700;
+      color: #64748b;
+      margin-top: 2px;
+    }
+
+    .history-entry {
+      border: 1.5px solid #dbeafe;
+      background: #f8fbff;
+      border-radius: 13px;
+      padding: 12px 14px;
+      margin-bottom: 10px;
+    }
+
+    .history-entry-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .history-entry-title {
+      font-weight: 800;
+      font-size: 0.92rem;
+      color: #0f172a;
+    }
+
+    .history-entry-meta {
+      font-size: 0.78rem;
+      color: #64748b;
+      margin-top: 2px;
+    }
+
+    .history-badge {
+      background: #2563eb;
+      color: #ffffff;
+      font-size: 0.78rem;
+      font-weight: 800;
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+
+    .history-details-box {
+      margin-top: 10px;
+      padding-top: 10px;
+      border-top: 1px solid #dbeafe;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      font-size: 0.82rem;
+    }
+
+    .hidden {
+      display: none !important;
+    }
+  </style>
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Top Header Banner -->
+    <header class="hero-banner">
+      <div class="hero-title-wrap">
+        <h1>Glencoe Math Connects, Course 1</h1>
+        <p>Interactive 6th Grade Practice Test Suite • Chapters 1–12</p>
+      </div>
+      <div id="hero-auth-actions" class="hero-actions hidden">
+        <span id="user-sync-badge" class="pill-btn pill-btn-glass" style="cursor:default;">☁ History Synced</span>
+        <button type="button" id="btn-all-chapters" class="pill-btn pill-btn-glass">☰ Chapters</button>
+        <button type="button" id="btn-open-history" class="pill-btn pill-btn-glass">📊 My History</button>
+        <button type="button" id="btn-sign-out" class="pill-btn pill-btn-white">Sign Out</button>
+      </div>
+    </header>
+
+    <!-- Main Centered White Card -->
+    <main class="main-card">
+      <div class="rainbow-bar"></div>
+      <div class="card-inner">
+        <!-- VIEW 1: REQUIRED EMAIL SIGN-IN GATE -->
+        <section id="view-auth" class="auth-gate-box">
+          <div class="auth-gate-header">
+            <div class="auth-lock-badge">🔒 Student Account Required</div>
+            <h2>Sign In to Access Practice Tests</h2>
+            <p>Sign in with your email to save progress across all 12 chapters and review your completed test history anytime.</p>
+          </div>
+
+          <div class="auth-mode-tabs">
+            <button type="button" id="tab-signin" class="auth-mode-tab active">Sign In</button>
+            <button type="button" id="tab-signup" class="auth-mode-tab">Create Account</button>
+          </div>
+
+          <div id="auth-alert" class="alert-pill hidden" role="alert"></div>
+
+          <form id="auth-form" novalidate>
+            <div id="name-field-wrap" class="field-group hidden">
+              <label class="field-label" for="input-name">Full Name</label>
+              <input id="input-name" class="field-input" type="text" placeholder="e.g., Jordan Taylor" autocomplete="name" />
+            </div>
+            <div class="field-group">
+              <label class="field-label" for="input-email">Email Address</label>
+              <input id="input-email" class="field-input" type="email" placeholder="student@example.com" autocomplete="email" />
+            </div>
+            <div class="field-group">
+              <label class="field-label" id="password-field-label" for="input-password">Password</label>
+              <div class="pw-input-wrap">
+                <input id="input-password" class="field-input" type="password" placeholder="At least 6 characters" autocomplete="current-password" />
+                <button type="button" id="btn-toggle-pw" class="pw-eye-btn" aria-label="Show or hide password">👁 Show</button>
+              </div>
+            </div>
+            <div id="forgot-row" style="text-align:right; margin-bottom:16px;">
+              <button type="button" id="btn-forgot-pw" style="background:none;border:none;color:#2563eb;font-weight:700;font-size:0.83rem;cursor:pointer;text-decoration:underline;">
+                Forgot password?
+              </button>
+            </div>
+            <button type="submit" id="btn-auth-submit" class="btn btn-check" style="width:100%;">
+              Sign In to Unlock Tests →
+            </button>
+            <div id="back-signin-row" class="hidden" style="text-align:center; margin-top:12px;">
+              <button type="button" id="btn-back-signin" style="background:none;border:none;color:#64748b;font-weight:700;font-size:0.84rem;cursor:pointer;text-decoration:underline;">
+                ← Back to Sign In
+              </button>
+            </div>
+          </form>
+
+          <div class="auth-chapter-preview">
+            <div class="auth-chapter-preview-title">Includes All 12 Course 1 Chapters (240 Total Questions)</div>
+            <div class="mini-chip-cloud">
+              <span class="mini-chip">Ch 1: Whole Numbers</span>
+              <span class="mini-chip">Ch 2: Statistics</span>
+              <span class="mini-chip">Ch 3: Decimals</span>
+              <span class="mini-chip">Ch 4: Fractions & Decimals</span>
+              <span class="mini-chip">Ch 5: Fraction Operations</span>
+              <span class="mini-chip">Ch 6: Ratios & Proportions</span>
+              <span class="mini-chip">Ch 7: Percents</span>
+              <span class="mini-chip">Ch 8: Geometry</span>
+              <span class="mini-chip">Ch 9: Area & Volume</span>
+              <span class="mini-chip">Ch 10: Integers</span>
+              <span class="mini-chip">Ch 11: Algebra</span>
+              <span class="mini-chip">Ch 12: Probability</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- VIEW 2: 12-CHAPTER SELECTOR HUB -->
+        <section id="view-hub" class="hidden">
+          <div class="hub-intro">
+            <h2>Select a Chapter Practice Test</h2>
+            <span>20 Questions Each • One at a Time</span>
+          </div>
+          <div id="chapter-grid" class="chapter-grid"></div>
+        </section>
+
+        <!-- VIEW 3: ACTIVE ONE-QUESTION-AT-A-TIME TEST -->
+        <section id="view-test" class="hidden">
+          <div class="test-top-bar">
+            <span id="test-chapter-badge" class="chapter-badge">Chapter 1</span>
+            <span id="test-type-badge" class="type-badge vocab">Vocabulary</span>
+          </div>
+
+          <div class="progress-meta">
+            <span id="progress-label">Question 1 of 20</span>
+            <span id="progress-pct">5%</span>
+          </div>
+          <div class="progress-track">
+            <div id="progress-fill" class="progress-fill" style="width: 5%;"></div>
+          </div>
+
+          <div id="pill-strip" class="pill-strip"></div>
+
+          <div class="question-box">
+            <p id="question-prompt" class="question-prompt"></p>
+          </div>
+
+          <div id="def-bank-box" class="def-bank-box hidden">
+            <div class="def-bank-title">📚 Definition Reference Bank (Shuffled)</div>
+            <div id="def-list" class="def-list"></div>
+          </div>
+
+          <div id="answer-area" class="answer-row"></div>
+
+          <div id="feedback-banner" class="feedback-banner hidden">
+            <div id="fb-title" class="fb-title"></div>
+            <div id="fb-body"></div>
+          </div>
+
+          <div class="nav-row">
+            <button type="button" id="btn-prev" class="btn btn-prev">← Previous</button>
+            <button type="button" id="btn-next" class="btn btn-next">Next Question →</button>
+          </div>
+        </section>
+
+        <!-- VIEW 4: CHAPTER COMPLETION SUMMARY -->
+        <section id="view-results" class="hidden">
+          <div class="results-hero">
+            <div class="score-ring">
+              <span id="res-pct" class="pct">100%</span>
+              <span id="res-frac" class="frac-lbl">20 / 20</span>
+            </div>
+            <h2 id="res-heading">Chapter Complete!</h2>
+            <p id="res-msg"></p>
+          </div>
+
+          <div class="results-actions">
+            <button type="button" id="btn-retake" class="btn btn-check">↻ Retake Chapter</button>
+            <button type="button" id="btn-res-chapters" class="btn btn-prev">☰ All Chapters</button>
+            <button type="button" id="btn-res-history" class="btn btn-outline-blue">📊 View History</button>
+          </div>
+
+          <div id="res-missed"></div>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <!-- History Modal -->
+  <div id="history-modal" class="modal-backdrop hidden">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3>📊 My Test History & Saved Progress</h3>
+        <button type="button" id="close-history-modal" class="btn btn-prev btn-sm">✕ Close</button>
+      </div>
+      <div id="history-modal-body" class="modal-body"></div>
+    </div>
+  </div>
+
+  <script type="module">
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
+    import {
+      getAuth,
+      signInAnonymously,
+      signInWithCustomToken,
+      onAuthStateChanged
+    } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";
+    import {
+      getFirestore,
+      doc,
+      getDoc,
+      setDoc,
+      onSnapshot
+    } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
+
+    // Helper for stacked HTML fractions
+// ... existing code ... -->
+    // =========================================================================
+    // STATE & VIEW HELPERS
+    // =========================================================================
+    const appId = typeof __app_id !== "undefined" ? __app_id : "glencoe-course1-suite";
+    let auth = null;
+    let db = null;
+    let firebaseReady = false;
+    let fbAuthUser = null;
+    let unsubscribeProgress = null;
+
+    try {
+      if (typeof __firebase_config !== "undefined" && __firebase_config) {
+        const parsedConfig = typeof __firebase_config === "string"
+          ? JSON.parse(__firebase_config)
+          : __firebase_config;
+        if (parsedConfig && parsedConfig.apiKey) {
+          const fbApp = initializeApp(parsedConfig);
+          auth = getAuth(fbApp);
+          db = getFirestore(fbApp);
+          firebaseReady = true;
+        }
+      }
+    } catch (_) {
+      firebaseReady = false;
+    }
+
+    async function ensureFirebaseAuth() {
+      if (!firebaseReady || !auth) return null;
+      if (auth.currentUser) {
+        fbAuthUser = auth.currentUser;
+        return fbAuthUser;
+      }
+      try {
+        if (typeof __initial_auth_token !== "undefined" && __initial_auth_token) {
+          const cred = await signInWithCustomToken(auth, __initial_auth_token);
+          fbAuthUser = cred.user;
+        } else {
+          const cred = await signInAnonymously(auth);
+          fbAuthUser = cred.user;
+        }
+        return fbAuthUser;
+      } catch (_) {
+        return null;
+      }
+    }
+
+    let currentUser = null;
+    let authMode = "signin";
+// ... existing code ... -->
+    // =========================================================================
+    // CROSS-DEVICE CLOUD PERSISTENCE (FIRESTORE + IN-MEMORY CACHE)
+    // =========================================================================
+    const inMemoryAccounts = {};
+    const inMemoryProgress = {};
+
+    function emailDocKey(email) {
+      return email.trim().toLowerCase().replace(/[^a-z0-9]/g, "_");
+    }
+
+    async function hashSecret(email, password) {
+      const text = `glencoe_c1_${email.trim().toLowerCase()}_${password}`;
+      if (window.crypto && window.crypto.subtle) {
+        const data = new TextEncoder().encode(text);
+        const buf = await window.crypto.subtle.digest("SHA-256", data);
+        return Array.from(new Uint8Array(buf))
+          .map(b => b.toString(16).padStart(2, "0"))
+          .join("");
+      }
+      return btoa(unescape(encodeURIComponent(text)));
+    }
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function saveCurrentInputOnly() {
+      const inputEl = document.getElementById("answer-input");
+      if (inputEl && appState.activeChapterNum !== null) {
+        appState.userAnswers[appState.currentIndex] = inputEl.value;
+      }
+    }
+
+    function subscribeUserProgress(user) {
+      if (unsubscribeProgress) {
+        unsubscribeProgress();
+        unsubscribeProgress = null;
+      }
+      if (!user) return;
+
+      const key = user.accountKey;
+      const cached = inMemoryProgress[key];
+      appState.inProgress = cached?.inProgress || {};
+      appState.completedHistory = cached?.completedHistory || [];
+
+      if (firebaseReady && db && fbAuthUser) {
+        const progressRef = doc(db, "artifacts", appId, "public", "data", "student_progress", key);
+        unsubscribeProgress = onSnapshot(
+          progressRef,
+          (snap) => {
+            if (snap.exists()) {
+              const data = snap.data();
+              appState.inProgress = data.inProgress || {};
+              appState.completedHistory = data.completedHistory || [];
+              inMemoryProgress[key] = {
+                inProgress: appState.inProgress,
+                completedHistory: appState.completedHistory
+              };
+              if (!viewHub.classList.contains("hidden")) {
+                renderHub();
+              }
+            }
+          },
+          () => {}
+        );
+      }
+    }
+
+    async function loadUserDataOnce(user) {
+      if (!user) return;
+      const key = user.accountKey;
+      const fbUser = await ensureFirebaseAuth();
+      if (firebaseReady && db && fbUser) {
+        try {
+          const snap = await getDoc(doc(db, "artifacts", appId, "public", "data", "student_progress", key));
+          if (snap.exists()) {
+            const data = snap.data();
+            appState.inProgress = data.inProgress || {};
+            appState.completedHistory = data.completedHistory || [];
+            inMemoryProgress[key] = {
+              inProgress: appState.inProgress,
+              completedHistory: appState.completedHistory
+            };
+          }
+        } catch (_) {}
+      }
+    }
+
+    async function persistUserData() {
+      if (!currentUser) return;
+      const key = currentUser.accountKey;
+      const syncBadge = document.getElementById("user-sync-badge");
+      if (syncBadge) syncBadge.textContent = "⏳ Syncing...";
+
+      const payload = {
+        email: currentUser.email,
+        displayName: currentUser.displayName,
+        inProgress: appState.inProgress,
+        completedHistory: appState.completedHistory,
+        updatedAt: new Date().toISOString()
+      };
+
+      inMemoryProgress[key] = {
+        inProgress: appState.inProgress,
+        completedHistory: appState.completedHistory
+      };
+
+      const fbUser = await ensureFirebaseAuth();
+      if (firebaseReady && db && fbUser) {
+        try {
+          await setDoc(doc(db, "artifacts", appId, "public", "data", "student_progress", key), payload);
+        } catch (_) {}
+      }
+
+      if (syncBadge) {
+        setTimeout(() => {
+          syncBadge.textContent = `☁ ${currentUser.displayName || currentUser.email}`;
+        }, 250);
+      }
+    }
+
+    function saveActiveProgress() {
+      if (!currentUser || appState.activeChapterNum === null) return;
+      const chNum = appState.activeChapterNum;
+      const existingDefOrder = appState.inProgress[chNum]?.defOrder || [];
+      appState.inProgress[chNum] = {
+        currentIndex: appState.currentIndex,
+        defOrder: existingDefOrder,
+        userAnswers: { ...appState.userAnswers },
+        results: { ...appState.results },
+        updatedAt: new Date().toLocaleString()
+      };
+      persistUserData();
+    }
+// ... existing code ... -->
+    function isValidEmail(email) {
+      return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+    }
+
+    function friendlyAuthError(err) {
+      const code = err?.code || "";
+      if (code === "auth/email-already-in-use") {
+        return "That email already has an account. Switch to the Sign In tab or reset your password.";
+      }
+      if (code === "auth/invalid-email") {
+        return "Please enter a valid email address (for example, student@example.com).";
+      }
+      if (code === "auth/weak-password") {
+        return "Password must be at least 6 characters long.";
+      }
+      if (code === "auth/invalid-credential" || code === "auth/wrong-password" || code === "auth/user-not-found") {
+        return "Incorrect email or password. Double-check your details or click Create Account.";
+      }
+      return err?.message || "Could not complete sign-in. Please try again.";
+    }
+
+    async function completeSignInState(userObj) {
+      currentUser = userObj;
+      const heroActions = document.getElementById("hero-auth-actions");
+      const syncBadge = document.getElementById("user-sync-badge");
+      heroActions.classList.remove("hidden");
+      syncBadge.textContent = `☁ ${userObj.displayName || userObj.email}`;
+
+      await loadUserDataOnce(userObj);
+      subscribeUserProgress(userObj);
+      showView("hub");
+      renderHub();
+    }
+
+    tabSigninBtn.addEventListener("click", () => setAuthMode("signin"));
+    tabSignupBtn.addEventListener("click", () => setAuthMode("signup"));
+    document.getElementById("btn-forgot-pw").addEventListener("click", () => setAuthMode("reset"));
+    document.getElementById("btn-back-signin").addEventListener("click", () => setAuthMode("signin"));
+
+    document.getElementById("btn-toggle-pw").addEventListener("click", () => {
+      const isHidden = inputPassword.type === "password";
+      inputPassword.type = isHidden ? "text" : "password";
+      document.getElementById("btn-toggle-pw").textContent = isHidden ? "🙈 Hide" : "👁 Show";
+    });
+
+    document.getElementById("auth-form").addEventListener("submit", async (e) => {
+      e.preventDefault();
+      clearAuthAlert();
+
+      const fullName = inputName.value.trim();
+      const email = inputEmail.value.trim().toLowerCase();
+      const password = inputPassword.value;
+
+      if (authMode === "signup" && !fullName) {
+        inputName.classList.add("input-error");
+        inputName.focus();
+        showAuthAlert("Please enter your Full Name to create your student account.", "error");
+        return;
+      }
+
+      if (!email || !isValidEmail(email)) {
+        inputEmail.classList.add("input-error");
+        inputEmail.focus();
+        showAuthAlert("Please enter a valid email address (for example, student@example.com).", "error");
+        return;
+      }
+
+      if (!password || password.length < 6) {
+        inputPassword.classList.add("input-error");
+        inputPassword.focus();
+        showAuthAlert("Password must be at least 6 characters long.", "error");
+        return;
+      }
+
+      const defaultBtnLabel = btnAuthSubmit.textContent;
+      btnAuthSubmit.disabled = true;
+
+      try {
+        const accountKey = emailDocKey(email);
+        const secretHash = await hashSecret(email, password);
+        const fbUser = await ensureFirebaseAuth();
+
+        if (authMode === "signup") {
+          btnAuthSubmit.textContent = "⏳ Creating Cloud Account...";
+
+          let existingAccount = inMemoryAccounts[accountKey] || null;
+          if (!existingAccount && firebaseReady && db && fbUser) {
+            const snap = await getDoc(doc(db, "artifacts", appId, "public", "data", "student_accounts", accountKey));
+            if (snap.exists()) existingAccount = snap.data();
+          }
+
+          if (existingAccount) {
+            throw { code: "auth/email-already-in-use" };
+          }
+
+          const newAccount = {
+            accountKey,
+            email,
+            displayName: fullName,
+            secretHash,
+            createdAt: new Date().toISOString()
+          };
+
+          inMemoryAccounts[accountKey] = newAccount;
+          if (firebaseReady && db && fbUser) {
+            await setDoc(doc(db, "artifacts", appId, "public", "data", "student_accounts", accountKey), newAccount);
+          }
+
+          await completeSignInState({
+            accountKey,
+            email,
+            displayName: fullName
+          });
+        } else if (authMode === "signin") {
+          btnAuthSubmit.textContent = "⏳ Signing In...";
+
+          let accountRecord = inMemoryAccounts[accountKey] || null;
+          if (firebaseReady && db && fbUser) {
+            const snap = await getDoc(doc(db, "artifacts", appId, "public", "data", "student_accounts", accountKey));
+            if (snap.exists()) {
+              accountRecord = snap.data();
+              inMemoryAccounts[accountKey] = accountRecord;
+            }
+          }
+
+          if (!accountRecord || accountRecord.secretHash !== secretHash) {
+            throw { code: "auth/invalid-credential" };
+          }
+
+          await completeSignInState({
+            accountKey,
+            email: accountRecord.email,
+            displayName: accountRecord.displayName || email.split("@")[0]
+          });
+        } else if (authMode === "reset") {
+          btnAuthSubmit.textContent = "⏳ Updating Cloud Password...";
+
+          let accountRecord = inMemoryAccounts[accountKey] || null;
+          if (firebaseReady && db && fbUser) {
+            const snap = await getDoc(doc(db, "artifacts", appId, "public", "data", "student_accounts", accountKey));
+            if (snap.exists()) {
+              accountRecord = snap.data();
+            }
+          }
+
+          if (!accountRecord) {
+            throw { code: "auth/user-not-found" };
+          }
+
+          accountRecord.secretHash = secretHash;
+          accountRecord.updatedAt = new Date().toISOString();
+          inMemoryAccounts[accountKey] = accountRecord;
+
+          if (firebaseReady && db && fbUser) {
+            await setDoc(doc(db, "artifacts", appId, "public", "data", "student_accounts", accountKey), accountRecord);
+          }
+
+          showAuthAlert(`Password updated for ${email}! You can sign in across any device with your new password now.`, "success");
+          setTimeout(() => setAuthMode("signin"), 1200);
+        }
+      } catch (err) {
+        showAuthAlert(friendlyAuthError(err), "error");
+      } finally {
+        btnAuthSubmit.disabled = false;
+        if (!currentUser) {
+          btnAuthSubmit.textContent = defaultBtnLabel;
+        }
+      }
+    });
+
+    (async function initAuthSession() {
+      if (firebaseReady && auth) {
+        onAuthStateChanged(auth, (user) => {
+          fbAuthUser = user;
+        });
+        await ensureFirebaseAuth();
+      }
+      showView("auth");
+    })();
+
+    document.getElementById("btn-sign-out").addEventListener("click", () => {
+      if (appState.activeChapterNum !== null) {
+        saveCurrentInputOnly();
+        saveActiveProgress();
+      }
+      if (unsubscribeProgress) {
+        unsubscribeProgress();
+        unsubscribeProgress = null;
+      }
+      currentUser = null;
+      appState.activeChapterNum = null;
+      appState.inProgress = {};
+      appState.completedHistory = [];
+
+      document.getElementById("hero-auth-actions").classList.add("hidden");
+      document.getElementById("history-modal").classList.add("hidden");
+      inputPassword.value = "";
+      setAuthMode("signin");
+      showView("auth");
+    });
+
+    // =========================================================================
+    // CHAPTER & TEST NAVIGATION LISTENERS
+// ... existing code ... -->
