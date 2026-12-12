@@ -1,0 +1,2752 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Glencoe Math Connects, Course 1 — All Chapters Practice Test Suite</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: linear-gradient(135deg, #eaf2ff 0%, #f8fbff 100%);
+      background-attachment: fixed;
+      color: #0f172a;
+      min-height: 100vh;
+      padding: 24px 16px 48px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .app-shell {
+      width: 100%;
+      max-width: 680px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    /* Clean Blue-Tinted Top Header Banner */
+    .hero-banner {
+      background: #ffffff;
+      color: #0f172a;
+      border-radius: 18px;
+      padding: 16px 20px;
+      box-shadow: 0 4px 20px rgba(37, 99, 235, 0.08);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      border: 1px solid #dbeafe;
+    }
+
+    .hero-title-wrap h1 {
+      margin: 0;
+      font-size: 1.15rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: #1e3a8a;
+    }
+
+    .hero-title-wrap p {
+      margin: 3px 0 0;
+      font-size: 0.82rem;
+      color: #64748b;
+      font-weight: 500;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .pill-btn {
+      border: 1px solid #cbd5e1;
+      border-radius: 10px;
+      padding: 7px 13px;
+      font-family: inherit;
+      font-size: 0.8rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: background 0.15s ease, border-color 0.15s ease;
+    }
+
+    .pill-btn:hover {
+      border-color: #94a3b8;
+    }
+
+    .pill-btn-glass {
+      background: #eff6ff;
+      color: #1d4ed8;
+      border-color: #bfdbfe;
+    }
+
+    .pill-btn-glass:hover {
+      background: #dbeafe;
+    }
+
+    .pill-btn-white {
+      background: #f1f5f9;
+      color: #475569;
+      border-color: #cbd5e1;
+    }
+
+    .pill-btn-white:hover {
+      background: #e2e8f0;
+      color: #0f172a;
+    }
+
+    /* Main Centered White Card */
+    .main-card {
+      background: #ffffff;
+      border-radius: 20px;
+      box-shadow: 0 10px 30px rgba(15, 23, 42, 0.07);
+      border: 1px solid #dbeafe;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .rainbow-bar {
+      height: 5px;
+      width: 100%;
+      background: #2563eb;
+    }
+
+    .card-inner {
+      padding: 26px 28px 30px;
+    }
+
+    @media (max-width: 540px) {
+      .card-inner {
+        padding: 20px 16px 24px;
+      }
+      .hero-banner {
+        padding: 14px 16px;
+      }
+    }
+
+    /* Mandatory Sign-In Gate */
+    .auth-gate-box {
+      max-width: 440px;
+      margin: 4px auto;
+    }
+
+    .auth-gate-header {
+      text-align: center;
+      margin-bottom: 18px;
+    }
+
+    .auth-lock-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #eff6ff;
+      color: #2563eb;
+      border: 1px solid #bfdbfe;
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+
+    .auth-gate-header h2 {
+      margin: 0 0 6px;
+      font-size: 1.32rem;
+      font-weight: 800;
+      color: #0f172a;
+    }
+
+    .auth-gate-header p {
+      margin: 0;
+      font-size: 0.88rem;
+      color: #64748b;
+      line-height: 1.48;
+      font-weight: 500;
+    }
+
+    .auth-mode-tabs {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      background: #f1f5f9;
+      padding: 4px;
+      border-radius: 12px;
+      border: 1px solid #e2e8f0;
+      margin-bottom: 16px;
+    }
+
+    .auth-mode-tab {
+      border: none;
+      background: transparent;
+      padding: 9px;
+      border-radius: 9px;
+      font-family: inherit;
+      font-size: 0.86rem;
+      font-weight: 700;
+      color: #64748b;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .auth-mode-tab.active {
+      background: #2563eb;
+      color: #ffffff;
+      box-shadow: 0 2px 6px rgba(37, 99, 235, 0.25);
+    }
+
+    .field-group {
+      margin-bottom: 14px;
+    }
+
+    .field-label {
+      display: block;
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: #334155;
+      margin-bottom: 6px;
+    }
+
+    .field-input {
+      width: 100%;
+      padding: 11px 14px;
+      border: 1.5px solid #cbd5e1;
+      border-radius: 11px;
+      font-family: inherit;
+      font-size: 0.95rem;
+      font-weight: 500;
+      color: #0f172a;
+      background: #ffffff;
+      outline: none;
+      transition: border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .field-input:focus {
+      border-color: #2563eb;
+      box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.14);
+    }
+
+    .field-input.input-error {
+      border-color: #dc2626;
+      background: #fef2f2;
+      box-shadow: 0 0 0 3px rgba(220, 38, 38, 0.12);
+    }
+
+    .pw-input-wrap {
+      position: relative;
+      display: flex;
+      align-items: center;
+    }
+
+    .pw-input-wrap .field-input {
+      padding-right: 76px;
+    }
+
+    .pw-eye-btn {
+      position: absolute;
+      right: 8px;
+      background: #f1f5f9;
+      border: 1px solid #cbd5e1;
+      color: #475569;
+      font-family: inherit;
+      font-size: 0.76rem;
+      font-weight: 700;
+      padding: 5px 10px;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    .pw-eye-btn:hover {
+      background: #e2e8f0;
+      color: #0f172a;
+    }
+
+    .alert-pill {
+      padding: 11px 14px;
+      border-radius: 12px;
+      font-size: 0.84rem;
+      font-weight: 600;
+      margin-bottom: 14px;
+    }
+
+    .alert-pill.error {
+      background: #fef2f2;
+      color: #991b1b;
+      border: 1px solid #fecaca;
+    }
+
+    .alert-pill.success {
+      background: #f0fdf4;
+      color: #166534;
+      border: 1px solid #bbf7d0;
+    }
+
+    .auth-chapter-preview {
+      margin-top: 20px;
+      padding-top: 16px;
+      border-top: 1px solid #e2e8f0;
+    }
+
+    .auth-chapter-preview-title {
+      font-size: 0.74rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: #64748b;
+      text-align: center;
+      margin-bottom: 10px;
+    }
+
+    .mini-chip-cloud {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 6px;
+    }
+
+    .mini-chip {
+      font-size: 0.74rem;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: #eff6ff;
+      color: #1d4ed8;
+      border: 1px solid #bfdbfe;
+    }
+
+    /* Chapter Selector Grid */
+    .hub-intro {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 16px;
+      padding: 12px 16px;
+      border-radius: 12px;
+      background: #eff6ff;
+      border: 1px solid #dbeafe;
+    }
+
+    .hub-intro h2 {
+      margin: 0;
+      font-size: 1.08rem;
+      font-weight: 800;
+      color: #1e3a8a;
+    }
+
+    .hub-intro span {
+      font-size: 0.82rem;
+      color: #2563eb;
+      font-weight: 700;
+    }
+
+    .chapter-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+    }
+
+    @media (max-width: 580px) {
+      .chapter-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .ch-card {
+      border-radius: 14px;
+      padding: 14px 16px;
+      background: #f8fbff;
+      border: 1.5px solid #dbeafe;
+      text-align: left;
+      cursor: pointer;
+      font-family: inherit;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 8px;
+      transition: transform 0.14s ease, border-color 0.14s ease, box-shadow 0.14s ease;
+    }
+
+    .ch-card:hover {
+      transform: translateY(-2px);
+      border-color: #2563eb;
+      background: #eff6ff;
+      box-shadow: 0 6px 16px rgba(37, 99, 235, 0.1);
+    }
+
+    .ch-card-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .ch-num-pill {
+      font-size: 0.74rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      padding: 3px 10px;
+      border-radius: 999px;
+      background: #2563eb;
+      color: #ffffff;
+    }
+
+    .ch-status-pill {
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: #ffffff;
+      color: #64748b;
+      border: 1px solid #cbd5e1;
+    }
+
+    .ch-status-pill.done {
+      background: #dcfce7;
+      color: #166534;
+      border-color: #86efac;
+    }
+
+    .ch-status-pill.prog {
+      background: #fef3c7;
+      color: #92400e;
+      border-color: #fcd34d;
+    }
+
+    .ch-title {
+      font-size: 0.96rem;
+      font-weight: 800;
+      color: #0f172a;
+      line-height: 1.3;
+    }
+
+    .ch-sub {
+      font-size: 0.79rem;
+      color: #64748b;
+      font-weight: 500;
+    }
+
+    /* Active Test Header & Progress */
+    .test-top-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .chapter-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      background: #2563eb;
+      color: #ffffff;
+    }
+
+    .type-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 5px 11px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+    }
+
+    .type-badge.vocab {
+      background: #eff6ff;
+      color: #1d4ed8;
+      border: 1px solid #bfdbfe;
+    }
+
+    .type-badge.skill {
+      background: #f1f5f9;
+      color: #475569;
+      border: 1px solid #cbd5e1;
+    }
+
+    .progress-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: #334155;
+      margin-bottom: 7px;
+    }
+
+    .progress-track {
+      width: 100%;
+      height: 10px;
+      background: #e2e8f0;
+      border-radius: 999px;
+      overflow: hidden;
+      margin-bottom: 14px;
+    }
+
+    .progress-fill {
+      height: 100%;
+      background: #2563eb;
+      border-radius: 999px;
+      transition: width 0.25s ease;
+    }
+
+    /* 1-20 Pill Navigator */
+    .pill-strip {
+      display: grid;
+      grid-template-columns: repeat(10, 1fr);
+      gap: 6px;
+      margin-bottom: 18px;
+    }
+
+    @media (max-width: 460px) {
+      .pill-strip {
+        grid-template-columns: repeat(5, 1fr);
+      }
+    }
+
+    .q-pill {
+      height: 32px;
+      border-radius: 8px;
+      border: 1.5px solid #cbd5e1;
+      background: #f8fafc;
+      color: #475569;
+      font-family: inherit;
+      font-size: 0.8rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.14s ease;
+    }
+
+    .q-pill:hover {
+      border-color: #2563eb;
+      background: #eff6ff;
+      color: #1d4ed8;
+    }
+
+    .q-pill.active {
+      border-color: #2563eb;
+      background: #2563eb;
+      color: #ffffff;
+    }
+
+    .q-pill.correct {
+      background: #dcfce7;
+      border-color: #16a34a;
+      color: #166534;
+    }
+
+    .q-pill.correct.active {
+      background: #16a34a;
+      color: #ffffff;
+    }
+
+    .q-pill.unsimplified {
+      background: #fef3c7;
+      border-color: #d97706;
+      color: #92400e;
+    }
+
+    .q-pill.unsimplified.active {
+      background: #d97706;
+      color: #ffffff;
+    }
+
+    .q-pill.incorrect {
+      background: #fee2e2;
+      border-color: #dc2626;
+      color: #991b1b;
+    }
+
+    .q-pill.incorrect.active {
+      background: #dc2626;
+      color: #ffffff;
+    }
+
+    /* Question Body */
+    .question-box {
+      background: #f8fbff;
+      border: 1.5px solid #dbeafe;
+      border-radius: 14px;
+      padding: 18px 20px;
+      margin-bottom: 16px;
+    }
+
+    .question-prompt {
+      font-size: 1.06rem;
+      font-weight: 700;
+      color: #0f172a;
+      line-height: 1.55;
+      margin: 0;
+    }
+
+    .vocab-term-highlight {
+      display: inline-block;
+      margin-top: 8px;
+      padding: 6px 14px;
+      border-radius: 10px;
+      background: #2563eb;
+      color: #ffffff;
+      font-size: 1.08rem;
+      font-weight: 800;
+    }
+
+    /* Stacked Fractions */
+    .frac {
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+      vertical-align: middle;
+      margin: 0 3px;
+      font-size: 0.92em;
+      line-height: 1.05;
+      font-weight: 700;
+    }
+
+    .frac .num {
+      border-bottom: 2px solid currentColor;
+      padding: 0 4px 2px;
+    }
+
+    .frac .den {
+      padding: 2px 4px 0;
+    }
+
+    /* Shuffled A-F Vocabulary Definition Bank */
+    .def-bank-box {
+      background: #f8fafc;
+      border: 1.5px solid #e2e8f0;
+      border-radius: 14px;
+      padding: 14px 16px;
+      margin-bottom: 16px;
+    }
+
+    .def-bank-title {
+      font-size: 0.76rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: #475569;
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .def-list {
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+
+    .def-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 10px;
+      padding: 8px 12px;
+      font-size: 0.87rem;
+      line-height: 1.42;
+      color: #1e293b;
+      font-weight: 500;
+    }
+
+    .def-letter {
+      flex-shrink: 0;
+      width: 24px;
+      height: 24px;
+      border-radius: 7px;
+      background: #2563eb;
+      color: #ffffff;
+      font-weight: 800;
+      font-size: 0.8rem;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* Answer Row */
+    .answer-row {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+
+    @media (max-width: 480px) {
+      .answer-row {
+        flex-direction: column;
+      }
+    }
+
+    .answer-input {
+      flex: 1;
+      padding: 12px 14px;
+      border: 1.5px solid #cbd5e1;
+      border-radius: 11px;
+      font-family: inherit;
+      font-size: 1rem;
+      font-weight: 600;
+      color: #0f172a;
+      background: #ffffff;
+      outline: none;
+      transition: border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .answer-input:focus {
+      border-color: #2563eb;
+      box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.14);
+    }
+
+    /* Feedback Banner */
+    .feedback-banner {
+      border-radius: 13px;
+      padding: 14px 16px;
+      margin-bottom: 16px;
+      border: 1.5px solid;
+      line-height: 1.48;
+      font-size: 0.9rem;
+    }
+
+    .feedback-banner.correct {
+      background: #f0fdf4;
+      border-color: #86efac;
+      color: #14532d;
+    }
+
+    .feedback-banner.unsimplified {
+      background: #fffbeb;
+      border-color: #fcd34d;
+      color: #78350f;
+    }
+
+    .feedback-banner.incorrect {
+      background: #fef2f2;
+      border-color: #fecaca;
+      color: #7f1d1d;
+    }
+
+    .fb-title {
+      font-weight: 800;
+      font-size: 0.95rem;
+      margin-bottom: 4px;
+    }
+
+    /* Navigation Row */
+    .nav-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      padding-top: 8px;
+      border-top: 1px solid #e2e8f0;
+    }
+
+    /* Buttons: Primary #2563eb & Secondary #64748b */
+    .btn {
+      border: none;
+      border-radius: 11px;
+      padding: 11px 18px;
+      font-family: inherit;
+      font-size: 0.92rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      transition: background 0.15s ease, transform 0.12s ease;
+    }
+
+    .btn:active {
+      transform: translateY(1px);
+    }
+
+    .btn:disabled {
+      opacity: 0.45;
+      cursor: not-allowed;
+      transform: none;
+    }
+
+    .btn-check {
+      background: #2563eb;
+      color: #ffffff;
+    }
+
+    .btn-check:hover:not(:disabled) {
+      background: #1d4ed8;
+    }
+
+    .btn-next {
+      background: #2563eb;
+      color: #ffffff;
+    }
+
+    .btn-next:hover:not(:disabled) {
+      background: #1d4ed8;
+    }
+
+    .btn-prev {
+      background: #64748b;
+      color: #ffffff;
+    }
+
+    .btn-prev:hover:not(:disabled) {
+      background: #475569;
+    }
+
+    .btn-outline-blue {
+      background: #eff6ff;
+      color: #2563eb;
+      border: 1.5px solid #bfdbfe;
+    }
+
+    .btn-outline-blue:hover {
+      background: #dbeafe;
+    }
+
+    .btn-sm {
+      padding: 6px 12px;
+      font-size: 0.8rem;
+      border-radius: 9px;
+    }
+
+    /* Results Screen */
+    .results-hero {
+      text-align: center;
+      padding: 10px 0 18px;
+    }
+
+    .score-ring {
+      width: 116px;
+      height: 116px;
+      border-radius: 50%;
+      background: #eff6ff;
+      border: 4px solid #2563eb;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 14px;
+    }
+
+    .score-ring .pct {
+      font-size: 1.65rem;
+      font-weight: 800;
+      color: #1d4ed8;
+      line-height: 1.1;
+    }
+
+    .score-ring .frac-lbl {
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: #64748b;
+      margin-top: 2px;
+    }
+
+    .results-hero h2 {
+      margin: 0 0 6px;
+      font-size: 1.3rem;
+      font-weight: 800;
+      color: #0f172a;
+    }
+
+    .results-hero p {
+      margin: 0;
+      font-size: 0.9rem;
+      color: #64748b;
+    }
+
+    .results-actions {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      margin: 16px 0 20px;
+    }
+
+    .all-correct-banner {
+      background: #f0fdf4;
+      border: 1.5px solid #86efac;
+      color: #166534;
+      padding: 14px 16px;
+      border-radius: 12px;
+      font-weight: 700;
+      text-align: center;
+    }
+
+    .missed-title {
+      font-size: 0.86rem;
+      font-weight: 800;
+      color: #991b1b;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      margin-bottom: 10px;
+    }
+
+    .missed-item {
+      background: #fef2f2;
+      border: 1px solid #fecaca;
+      border-radius: 12px;
+      padding: 12px 14px;
+      font-size: 0.86rem;
+      margin-bottom: 8px;
+      line-height: 1.45;
+    }
+
+    /* History Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.52);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      z-index: 50;
+    }
+
+    .modal-card {
+      background: #ffffff;
+      border-radius: 20px;
+      width: 100%;
+      max-width: 620px;
+      max-height: 86vh;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      border: 1px solid #dbeafe;
+      box-shadow: 0 20px 45px rgba(15, 23, 42, 0.22);
+    }
+
+    .modal-header {
+      padding: 16px 20px;
+      border-bottom: 1px solid #e2e8f0;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: #f8fbff;
+    }
+
+    .modal-header h3 {
+      margin: 0;
+      font-size: 1.05rem;
+      font-weight: 800;
+      color: #1e3a8a;
+    }
+
+    .modal-body {
+      padding: 18px 20px;
+      overflow-y: auto;
+    }
+
+    .history-stats-row {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+
+    .h-stat-card {
+      background: #f8fbff;
+      border: 1.5px solid #dbeafe;
+      border-radius: 12px;
+      padding: 12px;
+      text-align: center;
+    }
+
+    .h-stat-val {
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: #2563eb;
+    }
+
+    .h-stat-lbl {
+      font-size: 0.74rem;
+      font-weight: 700;
+      color: #64748b;
+      margin-top: 2px;
+    }
+
+    .history-entry {
+      border: 1.5px solid #dbeafe;
+      background: #f8fbff;
+      border-radius: 13px;
+      padding: 12px 14px;
+      margin-bottom: 10px;
+    }
+
+    .history-entry-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .history-entry-title {
+      font-weight: 800;
+      font-size: 0.92rem;
+      color: #0f172a;
+    }
+
+    .history-entry-meta {
+      font-size: 0.78rem;
+      color: #64748b;
+      margin-top: 2px;
+    }
+
+    .history-badge {
+      background: #2563eb;
+      color: #ffffff;
+      font-size: 0.78rem;
+      font-weight: 800;
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+
+    .history-details-box {
+      margin-top: 10px;
+      padding-top: 10px;
+      border-top: 1px solid #dbeafe;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      font-size: 0.82rem;
+    }
+
+    .hidden {
+      display: none !important;
+    }
+  </style>
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Top Header Banner -->
+    <header class="hero-banner">
+      <div class="hero-title-wrap">
+        <h1>Glencoe Math Connects, Course 1</h1>
+        <p>Interactive 6th Grade Practice Test Suite • Chapters 1–12</p>
+      </div>
+      <div id="hero-auth-actions" class="hero-actions hidden">
+        <span id="user-sync-badge" class="pill-btn pill-btn-glass" style="cursor:default;">☁ History Synced</span>
+        <button type="button" id="btn-all-chapters" class="pill-btn pill-btn-glass">☰ Chapters</button>
+        <button type="button" id="btn-open-history" class="pill-btn pill-btn-glass">📊 My History</button>
+        <button type="button" id="btn-sign-out" class="pill-btn pill-btn-white">Sign Out</button>
+      </div>
+    </header>
+
+    <!-- Main Centered White Card -->
+    <main class="main-card">
+      <div class="rainbow-bar"></div>
+      <div class="card-inner">
+        <!-- VIEW 1: REQUIRED EMAIL SIGN-IN GATE -->
+        <section id="view-auth" class="auth-gate-box">
+          <div class="auth-gate-header">
+            <div class="auth-lock-badge">🔒 Student Account Required</div>
+            <h2>Sign In to Access Practice Tests</h2>
+            <p>Sign in with your email to save progress across all 12 chapters and review your completed test history anytime.</p>
+          </div>
+
+          <div class="auth-mode-tabs">
+            <button type="button" id="tab-signin" class="auth-mode-tab active">Sign In</button>
+            <button type="button" id="tab-signup" class="auth-mode-tab">Create Account</button>
+          </div>
+
+          <div id="auth-alert" class="alert-pill hidden" role="alert"></div>
+
+          <form id="auth-form" novalidate>
+            <div id="name-field-wrap" class="field-group hidden">
+              <label class="field-label" for="input-name">Full Name</label>
+              <input id="input-name" class="field-input" type="text" placeholder="e.g., Jordan Taylor" autocomplete="name" />
+            </div>
+            <div class="field-group">
+              <label class="field-label" for="input-email">Email Address</label>
+              <input id="input-email" class="field-input" type="email" placeholder="student@example.com" autocomplete="email" />
+            </div>
+            <div class="field-group">
+              <label class="field-label" id="password-field-label" for="input-password">Password</label>
+              <div class="pw-input-wrap">
+                <input id="input-password" class="field-input" type="password" placeholder="At least 6 characters" autocomplete="current-password" />
+                <button type="button" id="btn-toggle-pw" class="pw-eye-btn" aria-label="Show or hide password">👁 Show</button>
+              </div>
+            </div>
+            <div id="forgot-row" style="text-align:right; margin-bottom:16px;">
+              <button type="button" id="btn-forgot-pw" style="background:none;border:none;color:#2563eb;font-weight:700;font-size:0.83rem;cursor:pointer;text-decoration:underline;">
+                Forgot password?
+              </button>
+            </div>
+            <button type="submit" id="btn-auth-submit" class="btn btn-check" style="width:100%;">
+              Sign In to Unlock Tests →
+            </button>
+            <div id="back-signin-row" class="hidden" style="text-align:center; margin-top:12px;">
+              <button type="button" id="btn-back-signin" style="background:none;border:none;color:#64748b;font-weight:700;font-size:0.84rem;cursor:pointer;text-decoration:underline;">
+                ← Back to Sign In
+              </button>
+            </div>
+          </form>
+
+          <div class="auth-chapter-preview">
+            <div class="auth-chapter-preview-title">Includes All 12 Course 1 Chapters (240 Total Questions)</div>
+            <div class="mini-chip-cloud">
+              <span class="mini-chip">Ch 1: Whole Numbers</span>
+              <span class="mini-chip">Ch 2: Statistics</span>
+              <span class="mini-chip">Ch 3: Decimals</span>
+              <span class="mini-chip">Ch 4: Fractions & Decimals</span>
+              <span class="mini-chip">Ch 5: Fraction Operations</span>
+              <span class="mini-chip">Ch 6: Ratios & Proportions</span>
+              <span class="mini-chip">Ch 7: Percents</span>
+              <span class="mini-chip">Ch 8: Geometry</span>
+              <span class="mini-chip">Ch 9: Area & Volume</span>
+              <span class="mini-chip">Ch 10: Integers</span>
+              <span class="mini-chip">Ch 11: Algebra</span>
+              <span class="mini-chip">Ch 12: Probability</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- VIEW 2: 12-CHAPTER SELECTOR HUB -->
+        <section id="view-hub" class="hidden">
+          <div class="hub-intro">
+            <h2>Select a Chapter Practice Test</h2>
+            <span>20 Questions Each • One at a Time</span>
+          </div>
+          <div id="chapter-grid" class="chapter-grid"></div>
+        </section>
+
+        <!-- VIEW 3: ACTIVE ONE-QUESTION-AT-A-TIME TEST -->
+        <section id="view-test" class="hidden">
+          <div class="test-top-bar">
+            <span id="test-chapter-badge" class="chapter-badge">Chapter 1</span>
+            <span id="test-type-badge" class="type-badge vocab">Vocabulary</span>
+          </div>
+
+          <div class="progress-meta">
+            <span id="progress-label">Question 1 of 20</span>
+            <span id="progress-pct">5%</span>
+          </div>
+          <div class="progress-track">
+            <div id="progress-fill" class="progress-fill" style="width: 5%;"></div>
+          </div>
+
+          <div id="pill-strip" class="pill-strip"></div>
+
+          <div class="question-box">
+            <p id="question-prompt" class="question-prompt"></p>
+          </div>
+
+          <div id="def-bank-box" class="def-bank-box hidden">
+            <div class="def-bank-title">📚 Definition Reference Bank (Shuffled)</div>
+            <div id="def-list" class="def-list"></div>
+          </div>
+
+          <div id="answer-area" class="answer-row"></div>
+
+          <div id="feedback-banner" class="feedback-banner hidden">
+            <div id="fb-title" class="fb-title"></div>
+            <div id="fb-body"></div>
+          </div>
+
+          <div class="nav-row">
+            <button type="button" id="btn-prev" class="btn btn-prev">← Previous</button>
+            <button type="button" id="btn-next" class="btn btn-next">Next Question →</button>
+          </div>
+        </section>
+
+        <!-- VIEW 4: CHAPTER COMPLETION SUMMARY -->
+        <section id="view-results" class="hidden">
+          <div class="results-hero">
+            <div class="score-ring">
+              <span id="res-pct" class="pct">100%</span>
+              <span id="res-frac" class="frac-lbl">20 / 20</span>
+            </div>
+            <h2 id="res-heading">Chapter Complete!</h2>
+            <p id="res-msg"></p>
+          </div>
+
+          <div class="results-actions">
+            <button type="button" id="btn-retake" class="btn btn-check">↻ Retake Chapter</button>
+            <button type="button" id="btn-res-chapters" class="btn btn-prev">☰ All Chapters</button>
+            <button type="button" id="btn-res-history" class="btn btn-outline-blue">📊 View History</button>
+          </div>
+
+          <div id="res-missed"></div>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <!-- History Modal -->
+  <div id="history-modal" class="modal-backdrop hidden">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3>📊 My Test History & Saved Progress</h3>
+        <button type="button" id="close-history-modal" class="btn btn-prev btn-sm">✕ Close</button>
+      </div>
+      <div id="history-modal-body" class="modal-body"></div>
+    </div>
+  </div>
+
+  <script type="module">
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
+    import {
+      getAuth,
+      createUserWithEmailAndPassword,
+      signInWithEmailAndPassword,
+      sendPasswordResetEmail,
+      updateProfile,
+      onAuthStateChanged,
+      signOut
+    } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";
+    import {
+      getFirestore,
+      doc,
+      getDoc,
+      setDoc
+    } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
+
+    // Helper for stacked HTML fractions
+    function f(num, den) {
+      return `<span class="frac"><span class="num">${num}</span><span class="den">${den}</span></span>`;
+    }
+
+    // =========================================================================
+    // COMPLETE 12-CHAPTER CURRICULUM DATA (6 VOCAB + 14 SKILL QUESTIONS EACH)
+    // Strict non-spoiler format placeholders on every single question
+    // =========================================================================
+    const CHAPTERS = [
+      {
+        num: 1,
+        icon: "🔢",
+        title: "Whole Numbers and Patterns",
+        subtitle: "Prime factors, powers, order of operations & equations",
+        vocab: [
+          { term: "Prime Number", def: "A whole number greater than 1 that has exactly two factors: 1 and itself." },
+          { term: "Composite Number", def: "A whole number greater than 1 that has more than two whole-number factors." },
+          { term: "Exponent", def: "The number that tells how many times the base is used as a factor." },
+          { term: "Order of Operations", def: "The rules used to evaluate a numerical expression with more than one operation (PEMDAS)." },
+          { term: "Variable", def: "A symbol, usually a letter, used to represent an unknown number." },
+          { term: "Equation", def: "A mathematical sentence containing an equals sign (=) showing two expressions are equal." }
+        ],
+        questions: [
+          { type: "text", prompt: "Write the prime factorization of 36 using exponents.", placeholder: "e.g., 2^3 * 5", answer: "2^2*3^2", displayAnswer: "2² × 3² (or 2^2 * 3^2)", explain: "36 = 4 × 9 = (2 × 2) × (3 × 3) = 2² × 3²." },
+          { type: "number", prompt: "Evaluate the power: 3⁴", placeholder: "e.g., 16", answer: "81", displayAnswer: "81", explain: "3⁴ = 3 × 3 × 3 × 3 = 81." },
+          { type: "number", prompt: "Evaluate: 18 + 12 ÷ 3 × 2", placeholder: "e.g., 20", answer: "26", displayAnswer: "26", explain: "Divide first: 12 ÷ 3 = 4. Multiply: 4 × 2 = 8. Add: 18 + 8 = 26." },
+          { type: "number", prompt: "Evaluate: 4 × (9 − 4)² − 15", placeholder: "e.g., 50", answer: "85", displayAnswer: "85", explain: "Parentheses: 9 − 4 = 5. Exponent: 5² = 25. Multiply: 4 × 25 = 100. Subtract: 100 − 15 = 85." },
+          { type: "number", prompt: "Evaluate the expression 5n − 7 when n = 6.", placeholder: "e.g., 12", answer: "23", displayAnswer: "23", explain: "Substitute n = 6: 5(6) − 7 = 30 − 7 = 23." },
+          { type: "number", prompt: "Evaluate a² + 3b when a = 4 and b = 5.", placeholder: "e.g., 19", answer: "31", displayAnswer: "31", explain: "4² + 3(5) = 16 + 15 = 31." },
+          { type: "number", prompt: "Solve mentally: x + 19 = 43. What is x?", placeholder: "e.g., 15", answer: "24", displayAnswer: "24", explain: "43 − 19 = 24, so x = 24." },
+          { type: "number", prompt: "Solve mentally: 7y = 84. What is y?", placeholder: "e.g., 9", answer: "12", displayAnswer: "12", explain: "84 ÷ 7 = 12, so y = 12." },
+          { type: "number", prompt: "Find the next number in the pattern: 4, 9, 16, 25, ___", placeholder: "e.g., 30", answer: "36", displayAnswer: "36", explain: "These are consecutive square numbers: 2², 3², 4², 5², so the next is 6² = 36." },
+          { type: "number", prompt: "Find the area of a rectangle with length 14 cm and width 9 cm (A = l × w).", placeholder: "e.g., 80", answer: "126", displayAnswer: "126", explain: "A = 14 × 9 = 126 square centimeters." },
+          { type: "number", prompt: "Find the perimeter of a square whose sides each measure 13 inches.", placeholder: "e.g., 36", answer: "52", displayAnswer: "52", explain: "P = 4 × 13 = 52 inches." },
+          { type: "text", prompt: "Identify whether 47 is Prime or Composite.", placeholder: "e.g., Composite", answer: "prime", displayAnswer: "Prime", explain: "47 has only two factors, 1 and 47, so it is a prime number." },
+          { type: "number", prompt: "Write 6 × 6 × 6 × 6 × 6 as a power. What is the exponent?", placeholder: "e.g., 3", answer: "5", displayAnswer: "5", explain: "6 is multiplied as a factor 5 times, so it is 6⁵ (exponent = 5)." },
+          { type: "number", prompt: "Word Problem: Tickets cost $12 for adults and $7 for students. What is the total cost for 2 adults and 4 students?", placeholder: "e.g., 40", answer: "52", displayAnswer: "52", explain: "2($12) + 4($7) = $24 + $28 = $52." }
+        ]
+      },
+      {
+        num: 2,
+        icon: "📊",
+        title: "Introduction to Statistics: Data and Graphs",
+        subtitle: "Mean, median, mode, range, outliers & line plots",
+        vocab: [
+          { term: "Mean", def: "The sum of the data divided by the number of pieces of data (the average)." },
+          { term: "Median", def: "The middle number in a set of data when the numbers are arranged in order." },
+          { term: "Mode", def: "The number or numbers that occur most often in a set of data." },
+          { term: "Range", def: "The difference between the greatest and least values in a set of data." },
+          { term: "Outlier", def: "A value that is much higher or much lower than the other values in a data set." },
+          { term: "Frequency Table", def: "A table that uses tally marks or numbers to show how often each item occurs." }
+        ],
+        questions: [
+          { type: "number", prompt: "Find the mean of the data set: 12, 15, 18, 21, 14.", placeholder: "e.g., 10", answer: "16", displayAnswer: "16", explain: "(12 + 15 + 18 + 21 + 14) ÷ 5 = 80 ÷ 5 = 16." },
+          { type: "number", prompt: "Find the median of the data set: 24, 19, 31, 15, 27.", placeholder: "e.g., 20", answer: "24", displayAnswer: "24", explain: "Order from least to greatest: 15, 19, 24, 27, 31. The middle value is 24." },
+          { type: "number", prompt: "Find the median of the even-numbered set: 8, 12, 16, 20.", placeholder: "e.g., 11", answer: "14", displayAnswer: "14", explain: "The two middle numbers are 12 and 16. (12 + 16) ÷ 2 = 14." },
+          { type: "number", prompt: "Find the mode of the data set: 7, 9, 5, 9, 4, 9, 7.", placeholder: "e.g., 5", answer: "9", displayAnswer: "9", explain: "9 appears three times, more often than any other number." },
+          { type: "number", prompt: "Find the range of the temperatures: 64°F, 78°F, 59°F, 83°F, 71°F.", placeholder: "e.g., 15", answer: "24", displayAnswer: "24", explain: "Greatest (83) − Least (59) = 24°F." },
+          { type: "number", prompt: "Identify the outlier in the data set: 42, 45, 41, 9, 44, 43.", placeholder: "e.g., 40", answer: "9", displayAnswer: "9", explain: "9 is much lower than all the other values in the low 40s." },
+          { type: "number", prompt: "In a stem-and-leaf plot, the stem is 6 and the leaf is 8. What number does this represent?", placeholder: "e.g., 42", answer: "68", displayAnswer: "68", explain: "Stem 6 (tens) and leaf 8 (ones) represent 68." },
+          { type: "number", prompt: "A student scored 82, 90, and 86 on three quizzes. What score is needed on the 4th quiz to have a mean of 88?", placeholder: "e.g., 85", answer: "94", displayAnswer: "94", explain: "Total needed = 88 × 4 = 352. Current sum = 82 + 90 + 86 = 258. 352 − 258 = 94." },
+          { type: "text", prompt: "Which type of graph is best for showing how temperature changes over 12 hours (Bar Graph or Line Graph)?", placeholder: "e.g., Bar Graph", answer: "linegraph", displayAnswer: "Line Graph", explain: "A line graph best shows change over time." },
+          { type: "number", prompt: "Find the mean of: 4, 6, 8, 10, 12, 14.", placeholder: "e.g., 7", answer: "9", displayAnswer: "9", explain: "54 ÷ 6 = 9." },
+          { type: "number", prompt: "If the range of a data set is 18 and the least value is 23, what is the greatest value?", placeholder: "e.g., 35", answer: "41", displayAnswer: "41", explain: "23 + 18 = 41." },
+          { type: "text", prompt: "Does adding an extremely high outlier increase or decrease the mean?", placeholder: "e.g., decrease", answer: "increase", displayAnswer: "Increase", explain: "A very high outlier pulls the sum up, which increases the mean." },
+          { type: "number", prompt: "How many X's are on a line plot if 14 students were surveyed and each student placed one X?", placeholder: "e.g., 10", answer: "14", displayAnswer: "14", explain: "Each X represents one data value, so there are 14 X's." },
+          { type: "number", prompt: "Word Problem: Five backpacks weigh 11, 13, 10, 11, and 15 pounds. Find the mean weight in pounds.", placeholder: "e.g., 10", answer: "12", displayAnswer: "12", explain: "(11 + 13 + 10 + 11 + 15) ÷ 5 = 60 ÷ 5 = 12 pounds." }
+        ]
+      },
+      {
+        num: 3,
+        icon: "💠",
+        title: "Operations with Decimals",
+        subtitle: "Place value, rounding, estimating & all 4 decimal operations",
+        vocab: [
+          { term: "Tenths", def: "The first place to the right of the decimal point, representing parts out of 10." },
+          { term: "Hundredths", def: "The second place to the right of the decimal point, representing parts out of 100." },
+          { term: "Equivalent Decimals", def: "Decimals that name the same value, such as 0.4 and 0.40." },
+          { term: "Compatible Numbers", def: "Numbers that are easy to divide or compute mentally when estimating." },
+          { term: "Annexing Zeros", def: "Placing zeros to the right of the last digit in a decimal without changing its value." },
+          { term: "Clustering", def: "An estimation method used when all addends are close to the same number." }
+        ],
+        questions: [
+          { type: "number", prompt: "Round 14.683 to the nearest tenth.", placeholder: "e.g., 12.3", answer: "14.7", displayAnswer: "14.7", explain: "Look at the hundredths digit (8 ≥ 5), so round 6 up to 7 → 14.7." },
+          { type: "symbol", prompt: "Compare using <, >, or = : 0.705 ___ 0.75", placeholder: "e.g., =", answer: "<", displayAnswer: "<", explain: "0.705 < 0.750 because 0 hundredths is less than 5 hundredths." },
+          { type: "number", prompt: "Estimate the sum by rounding each decimal to the nearest whole number: 8.72 + 4.19", placeholder: "e.g., 10", answer: "13", displayAnswer: "13", explain: "8.72 rounds to 9 and 4.19 rounds to 4. 9 + 4 = 13." },
+          { type: "number", prompt: "Find the sum: 12.45 + 6.8", placeholder: "e.g., 15.25", answer: "19.25", displayAnswer: "19.25", explain: "Line up decimal points: 12.45 + 6.80 = 19.25." },
+          { type: "number", prompt: "Find the difference: 15.2 − 7.64", placeholder: "e.g., 8.40", answer: "7.56", displayAnswer: "7.56", explain: "Annex a zero: 15.20 − 7.64 = 7.56." },
+          { type: "number", prompt: "Multiply: 3.4 × 2.5", placeholder: "e.g., 6.2", answer: "8.5", displayAnswer: "8.5", explain: "34 × 25 = 850. With 2 decimal places total, 8.50 = 8.5." },
+          { type: "number", prompt: "Multiply: 0.06 × 0.4", placeholder: "e.g., 0.12", answer: "0.024", displayAnswer: "0.024", explain: "6 × 4 = 24. Count 3 decimal places total → 0.024." },
+          { type: "number", prompt: "Divide: 18.72 ÷ 6", placeholder: "e.g., 2.45", answer: "3.12", displayAnswer: "3.12", explain: "18 ÷ 6 = 3 and 0.72 ÷ 6 = 0.12 → 3.12." },
+          { type: "number", prompt: "Divide: 8.4 ÷ 0.3", placeholder: "e.g., 14", answer: "28", displayAnswer: "28", explain: "Multiply both by 10: 84 ÷ 3 = 28." },
+          { type: "number", prompt: "Evaluate 4.5 × 10³.", placeholder: "e.g., 450", answer: "4500", displayAnswer: "4,500", explain: "Move the decimal point 3 places to the right → 4,500." },
+          { type: "number", prompt: "Using clustering, estimate: $5.89 + $6.12 + $5.95 + $6.04", placeholder: "e.g., 20", answer: "24", displayAnswer: "24", explain: "All four numbers cluster around $6. 4 × $6 = $24." },
+          { type: "number", prompt: "Find the quotient: 0.96 ÷ 0.08", placeholder: "e.g., 6", answer: "12", displayAnswer: "12", explain: "Move both decimal points 2 places right: 96 ÷ 8 = 12." },
+          { type: "number", prompt: "Round 9.996 to the nearest hundredth.", placeholder: "e.g., 9.50", answer: "10", displayAnswer: "10.00 (or 10)", explain: "Thousandths digit is 6 ≥ 5, rounding 9.99 up to 10.00." },
+          { type: "number", prompt: "Word Problem: Maya buys 3 notebooks at $2.45 each and pays with a $10 bill. How much change does she receive?", placeholder: "e.g., 3.50", answer: "2.65", displayAnswer: "2.65", explain: "3 × $2.45 = $7.35. Change: $10.00 − $7.35 = $2.65." }
+        ]
+      },
+      {
+        num: 4,
+        icon: "🍕",
+        title: "Fractions and Decimals",
+        subtitle: "GCF, simplifying fractions, LCM, mixed numbers & conversions",
+        vocab: [
+          { term: "Greatest Common Factor (GCF)", def: "The greatest of the common factors of two or more numbers." },
+          { term: "Simplest Form", def: "A fraction whose numerator and denominator have a GCF of 1." },
+          { term: "Least Common Multiple (LCM)", def: "The least nonzero number that is a multiple of two or more whole numbers." },
+          { term: "Least Common Denominator (LCD)", def: "The least common multiple of the denominators of two or more fractions." },
+          { term: "Mixed Number", def: "A number made up of a whole number and a fraction." },
+          { term: "Terminating Decimal", def: "A decimal whose digits end because the division stops with a remainder of 0." }
+        ],
+        questions: [
+          { type: "number", prompt: "Find the Greatest Common Factor (GCF) of 24 and 36.", placeholder: "e.g., 6", answer: "12", displayAnswer: "12", explain: "Factors of 24: 1,2,3,4,6,8,12,24. Factors of 36: 1,2,3,4,6,9,12,18,36. GCF = 12." },
+          { type: "fraction", prompt: `Write ${f(18, 24)} in simplest form.`, placeholder: "e.g., 2/5", answer: "3/4", displayAnswer: "3/4", explain: "Divide numerator and denominator by GCF 6: 18÷6 = 3 and 24÷6 = 4 → 3/4." },
+          { type: "fraction", prompt: `Write ${f(23, 5)} as a mixed number.`, placeholder: "e.g., 3 1/4", answer: "4 3/5", displayAnswer: "4 3/5", explain: "23 ÷ 5 = 4 with remainder 3 → 4 3/5." },
+          { type: "fraction", prompt: `Write 3 ${f(2, 7)} as an improper fraction.`, placeholder: "e.g., 15/4", answer: "23/7", displayAnswer: "23/7", explain: "(3 × 7 + 2) / 7 = 23/7." },
+          { type: "number", prompt: "Find the Least Common Multiple (LCM) of 6 and 8.", placeholder: "e.g., 18", answer: "24", displayAnswer: "24", explain: "Multiples of 6: 6, 12, 18, 24. Multiples of 8: 8, 16, 24. LCM = 24." },
+          { type: "number", prompt: `Find the Least Common Denominator (LCD) of ${f(3, 4)} and ${f(5, 10)}.`, placeholder: "e.g., 12", answer: "20", displayAnswer: "20", explain: "The LCM of 4 and 10 is 20." },
+          { type: "symbol", prompt: `Compare using <, >, or = : ${f(5, 8)} ___ ${f(2, 3)}`, placeholder: "e.g., =", answer: "<", displayAnswer: "<", explain: "With LCD 24: 15/24 < 16/24, so 5/8 < 2/3." },
+          { type: "number", prompt: `Write ${f(3, 8)} as a decimal.`, placeholder: "e.g., 0.25", answer: "0.375", displayAnswer: "0.375", explain: "3 ÷ 8 = 0.375." },
+          { type: "fraction", prompt: "Write 0.65 as a fraction in simplest form.", placeholder: "e.g., 3/8", answer: "13/20", displayAnswer: "13/20", explain: "0.65 = 65/100. Divide by 5 → 13/20." },
+          { type: "fraction", prompt: "Write 2.4 as a mixed number in simplest form.", placeholder: "e.g., 1 3/4", answer: "2 2/5", displayAnswer: "2 2/5", explain: "2.4 = 2 4/10 = 2 2/5." },
+          { type: "fraction", prompt: `Simplify ${f(28, 42)} completely.`, placeholder: "e.g., 3/5", answer: "2/3", displayAnswer: "2/3", explain: "Divide both by GCF 14 → 2/3." },
+          { type: "symbol", prompt: `Compare using <, >, or = : 0.6 ___ ${f(3, 5)}`, placeholder: "e.g., >", answer: "=", displayAnswer: "=", explain: "3 ÷ 5 = 0.6, so they are equal." },
+          { type: "number", prompt: "Find the GCF of 15, 30, and 45.", placeholder: "e.g., 5", answer: "15", displayAnswer: "15", explain: "15 divides evenly into 15, 30, and 45." },
+          { type: "fraction", prompt: "Word Problem: In a class of 25 students, 15 ride the bus. Write the fraction of students who ride the bus in simplest form.", placeholder: "e.g., 2/7", answer: "3/5", displayAnswer: "3/5", explain: "15/25 simplifies by dividing by 5 to 3/5." }
+        ]
+      },
+      {
+        num: 5,
+        icon: "➗",
+        title: "Operations with Fractions",
+        subtitle: "Rounding, estimating, adding, subtracting, multiplying & dividing",
+        vocab: [
+          { term: "Like Fractions", def: "Fractions that have the exact same denominator." },
+          { term: "Unlike Fractions", def: "Fractions that have different denominators." },
+          { term: "Reciprocal", def: "Two numbers whose product is 1 (found by inverting a fraction's numerator and denominator)." },
+          { term: "Benchmark Fraction", def: "Common fractions such as 0, 1/2, and 1 used for rounding and estimating." },
+          { term: "Improper Fraction", def: "A fraction in which the numerator is greater than or equal to the denominator." },
+          { term: "Compatible Fractions", def: "Fractions that are easy to compute mentally, such as 3/8 × 24." }
+        ],
+        questions: [
+          { type: "fraction", prompt: `Round ${f(7, 8)} to 0, ${f(1, 2)}, or 1.`, placeholder: "e.g., 1/2", answer: "1", displayAnswer: "1", explain: "7 is very close to 8, so 7/8 rounds to 1." },
+          { type: "number", prompt: `Estimate the sum by rounding each mixed number to the nearest whole number: 6 ${f(4, 5)} + 2 ${f(1, 6)}`, placeholder: "e.g., 7", answer: "9", displayAnswer: "9", explain: "6 4/5 rounds to 7 and 2 1/6 rounds to 2. 7 + 2 = 9." },
+          { type: "fraction", prompt: `Add and simplify: ${f(5, 12)} + ${f(1, 12)}`, placeholder: "e.g., 2/3", answer: "1/2", displayAnswer: "1/2", explain: "5/12 + 1/12 = 6/12 = 1/2." },
+          { type: "fraction", prompt: `Add and simplify: ${f(2, 3)} + ${f(1, 4)}`, placeholder: "e.g., 5/8", answer: "11/12", displayAnswer: "11/12", explain: "LCD is 12: 8/12 + 3/12 = 11/12." },
+          { type: "fraction", prompt: `Subtract and simplify: ${f(5, 6)} − ${f(1, 3)}`, placeholder: "e.g., 1/4", answer: "1/2", displayAnswer: "1/2", explain: "5/6 − 2/6 = 3/6 = 1/2." },
+          { type: "fraction", prompt: `Add and simplify: 3 ${f(3, 4)} + 2 ${f(1, 2)}`, placeholder: "e.g., 5 1/3", answer: "6 1/4", displayAnswer: "6 1/4", explain: "3 3/4 + 2 2/4 = 5 5/4 = 6 1/4." },
+          { type: "fraction", prompt: `Subtract and simplify (borrow if needed): 5 ${f(1, 4)} − 2 ${f(3, 4)}`, placeholder: "e.g., 3 1/4", answer: "2 1/2", displayAnswer: "2 1/2", explain: "Rename 5 1/4 as 4 5/4. 4 5/4 − 2 3/4 = 2 2/4 = 2 1/2." },
+          { type: "fraction", prompt: `Multiply and simplify: ${f(3, 8)} × 23`, placeholder: "e.g., 7 1/4", answer: "8 5/8", displayAnswer: "8 5/8", explain: "3/8 × 23/1 = 69/8 = 8 5/8." },
+          { type: "fraction", prompt: `Multiply and simplify: ${f(4, 9)} × ${f(3, 8)}`, placeholder: "e.g., 2/5", answer: "1/6", displayAnswer: "1/6", explain: "Cross-simplify 4 & 8 (1 & 2) and 3 & 9 (1 & 3): (1×1)/(3×2) = 1/6." },
+          { type: "fraction", prompt: `Multiply and simplify: 2 ${f(1, 2)} × 1 ${f(3, 5)}`, placeholder: "e.g., 3 1/2", answer: "4", displayAnswer: "4", explain: "5/2 × 8/5 = 40/10 = 4." },
+          { type: "fraction", prompt: `What is the reciprocal of 2 ${f(1, 3)}?`, placeholder: "e.g., 2/5", answer: "3/7", displayAnswer: "3/7", explain: "2 1/3 = 7/3, and its reciprocal is 3/7." },
+          { type: "fraction", prompt: `Divide and simplify: ${f(3, 4)} ÷ ${f(3, 8)}`, placeholder: "e.g., 1/2", answer: "2", displayAnswer: "2", explain: "3/4 × 8/3 = 24/12 = 2." },
+          { type: "fraction", prompt: `Divide and simplify: 4 ${f(1, 2)} ÷ 1 ${f(1, 2)}`, placeholder: "e.g., 2 1/2", answer: "3", displayAnswer: "3", explain: "9/2 ÷ 3/2 = 9/2 × 2/3 = 3." },
+          { type: "fraction", prompt: `Word Problem: A recipe uses 2 ${f(1, 4)} cups of flour per batch. How many cups are needed for 3 batches?`, placeholder: "e.g., 5 1/2", answer: "6 3/4", displayAnswer: "6 3/4", explain: "2 1/4 × 3 = 9/4 × 3/1 = 27/4 = 6 3/4 cups." }
+        ]
+      },
+      {
+        num: 6,
+        icon: "⚖️",
+        title: "Ratio, Proportion, and Functions",
+        subtitle: "Ratios, unit rates, proportions, scale drawings & function tables",
+        vocab: [
+          { term: "Ratio", def: "A comparison of two quantities by division." },
+          { term: "Rate", def: "A ratio comparing two quantities with different units." },
+          { term: "Unit Rate", def: "A rate that is simplified so that it has a denominator of 1 unit." },
+          { term: "Proportion", def: "An equation stating that two ratios or rates are equivalent." },
+          { term: "Scale Drawing", def: "A proportional two-dimensional drawing of an object that is too large or too small to draw full size." },
+          { term: "Function", def: "A relation that assigns exactly one output value to each input value." }
+        ],
+        questions: [
+          { type: "text", prompt: "Write the ratio 18 wins to 24 losses as a fraction in simplest form.", placeholder: "e.g., 2/5", answer: "3/4", displayAnswer: "3/4", explain: "18/24 simplifies by dividing by 6 to 3/4." },
+          { type: "number", prompt: "Find the unit rate: $36 for 4 movie tickets (dollars per ticket).", placeholder: "e.g., 8", answer: "9", displayAnswer: "9", explain: "$36 ÷ 4 = $9 per ticket." },
+          { type: "number", prompt: "Find the unit rate: 260 miles in 4 hours (miles per hour).", placeholder: "e.g., 55", answer: "65", displayAnswer: "65", explain: "260 ÷ 4 = 65 mph." },
+          { type: "number", prompt: `Solve the proportion: ${f(3, 5)} = ${f("x", 35)}. What is x?`, placeholder: "e.g., 15", answer: "21", displayAnswer: "21", explain: "5 × 7 = 35, so 3 × 7 = 21." },
+          { type: "number", prompt: `Solve the proportion: ${f(8, 12)} = ${f(6, "n")}. What is n?`, placeholder: "e.g., 10", answer: "9", displayAnswer: "9", explain: "8n = 72 → n = 9." },
+          { type: "number", prompt: "On a map, 1 inch = 35 miles. Two cities are 4.5 inches apart on the map. What is the actual distance in miles?", placeholder: "e.g., 120", answer: "157.5", displayAnswer: "157.5", explain: "4.5 × 35 = 157.5 miles." },
+          { type: "number", prompt: "A function rule is y = 4x + 3. Find the output y when input x = 5.", placeholder: "e.g., 18", answer: "23", displayAnswer: "23", explain: "y = 4(5) + 3 = 20 + 3 = 23." },
+          { type: "number", prompt: "A function rule is y = 3x − 2. Find the input x when output y = 19.", placeholder: "e.g., 5", answer: "7", displayAnswer: "7", explain: "3x − 2 = 19 → 3x = 21 → x = 7." },
+          { type: "number", prompt: "Which is the better buy: 6 oz for $1.80 or 10 oz for $2.50? Enter the lower unit price in cents per oz.", placeholder: "e.g., 30", answer: "25", displayAnswer: "25", explain: "180¢ ÷ 6 = 30¢/oz vs. 250¢ ÷ 10 = 25¢/oz." },
+          { type: "text", prompt: "Are the ratios 6:9 and 10:15 equivalent? (Yes or No)", placeholder: "e.g., No", answer: "yes", displayAnswer: "Yes", explain: "Both simplify to 2:3." },
+          { type: "number", prompt: "If 5 notebooks cost $6.25, how much will 8 notebooks cost in dollars?", placeholder: "e.g., 9.50", answer: "10", displayAnswer: "10 (or $10.00)", explain: "Unit cost = $1.25. 8 × $1.25 = $10.00." },
+          { type: "number", prompt: "In a function table, inputs (1, 2, 3, 4) give outputs (6, 12, 18, 24). What is the output for input 7?", placeholder: "e.g., 36", answer: "42", displayAnswer: "42", explain: "Rule is y = 6x, so 6 × 7 = 42." },
+          { type: "number", prompt: "A scale model car uses the scale 1 cm : 24 cm. If the model is 15 cm long, how many cm long is the real car?", placeholder: "e.g., 300", answer: "360", displayAnswer: "360", explain: "15 × 24 = 360 cm." },
+          { type: "number", prompt: "Word Problem: A swimmer completes 12 laps in 9 minutes. At this rate, how many laps will she swim in 24 minutes?", placeholder: "e.g., 28", answer: "32", displayAnswer: "32", explain: "12/9 = 4/3 laps per minute. 24 × (4/3) = 32 laps." }
+        ]
+      },
+      {
+        num: 7,
+        icon: "💯",
+        title: "Percent and Probability",
+        subtitle: "Percents, decimals, fractions, percent of a number & sales tax",
+        vocab: [
+          { term: "Percent", def: "A ratio that compares a number to 100." },
+          { term: "Percent Proportion", def: "An equation comparing part to whole with percent over 100 (part/whole = %/100)." },
+          { term: "Discount", def: "The amount by which the regular price of an item is reduced." },
+          { term: "Sales Tax", def: "An additional amount of money charged on items that people buy, calculated as a percent." },
+          { term: "Tip (Gratuity)", def: "A small amount of money given in return for a service, usually a percent of the bill." },
+          { term: "Commission", def: "Money paid to a salesperson based on a percent of total sales." }
+        ],
+        questions: [
+          { type: "number", prompt: "Write 64% as a decimal.", placeholder: "e.g., 0.45", answer: "0.64", displayAnswer: "0.64", explain: "64% = 64 ÷ 100 = 0.64." },
+          { type: "fraction", prompt: "Write 35% as a fraction in simplest form.", placeholder: "e.g., 2/5", answer: "7/20", displayAnswer: "7/20", explain: "35/100 simplifies by dividing by 5 to 7/20." },
+          { type: "percent", prompt: `Write ${f(9, 20)} as a percent.`, placeholder: "e.g., 40%", answer: "45%", displayAnswer: "45%", explain: "9/20 = 45/100 = 45%." },
+          { type: "percent", prompt: "Write 0.08 as a percent.", placeholder: "e.g., 12%", answer: "8%", displayAnswer: "8%", explain: "0.08 × 100 = 8%." },
+          { type: "number", prompt: "Find 25% of 84.", placeholder: "e.g., 18", answer: "21", displayAnswer: "21", explain: "25% = 1/4, and 84 ÷ 4 = 21." },
+          { type: "number", prompt: "Find 40% of 150.", placeholder: "e.g., 50", answer: "60", displayAnswer: "60", explain: "0.40 × 150 = 60." },
+          { type: "number", prompt: "Estimate 19% of 302 using compatible numbers.", placeholder: "e.g., 50", answer: "60", displayAnswer: "60", explain: "20% of 300 = 0.20 × 300 = 60." },
+          { type: "percent", prompt: "What percent of 40 is 14?", placeholder: "e.g., 25%", answer: "35%", displayAnswer: "35%", explain: "14/40 = 7/20 = 35/100 = 35%." },
+          { type: "number", prompt: "18 is 30% of what number?", placeholder: "e.g., 50", answer: "60", displayAnswer: "60", explain: "18 ÷ 0.30 = 60." },
+          { type: "number", prompt: "A $40 jacket is on sale for 20% off. What is the dollar amount of the discount?", placeholder: "e.g., 6", answer: "8", displayAnswer: "8 (or $8)", explain: "20% of $40 = 0.20 × 40 = $8." },
+          { type: "number", prompt: "Find the sale price of a $60 video game that is discounted by 15%.", placeholder: "e.g., 48", answer: "51", displayAnswer: "51 (or $51)", explain: "Discount = 0.15 × 60 = $9. Sale price = $60 − $9 = $51." },
+          { type: "number", prompt: "A meal costs $30.00. You leave a 20% tip. What is the total cost including tip?", placeholder: "e.g., 34", answer: "36", displayAnswer: "36 (or $36)", explain: "Tip = 0.20 × $30 = $6. Total = $30 + $6 = $36." },
+          { type: "percent", prompt: "Write 1.25 as a percent.", placeholder: "e.g., 110%", answer: "125%", displayAnswer: "125%", explain: "1.25 × 100 = 125%." },
+          { type: "percent", prompt: "Word Problem: Elena answered 22 out of 25 test questions correctly. What percent did she get correct?", placeholder: "e.g., 80%", answer: "88%", displayAnswer: "88%", explain: "22/25 = 88/100 = 88%." }
+        ]
+      },
+      {
+        num: 8,
+        icon: "📐",
+        title: "Systems of Measurement",
+        subtitle: "Customary & metric length, weight, mass, capacity & time",
+        vocab: [
+          { term: "Customary System", def: "The measurement system commonly used in the United States (inches, feet, pounds, gallons)." },
+          { term: "Metric System", def: "A decimal system of measurement based on powers of 10 (meters, grams, liters)." },
+          { term: "Capacity", def: "The measure of how much a container can hold." },
+          { term: "Mass", def: "The amount of matter in an object, measured in grams or kilograms." },
+          { term: "Unit Ratio", def: "A ratio of two equivalent measurements used to convert from one unit to another." },
+          { term: "Elapsed Time", def: "The amount of time that passes between a starting time and an ending time." }
+        ],
+        questions: [
+          { type: "number", prompt: "Convert 5 feet to inches (1 ft = 12 in.).", placeholder: "e.g., 48", answer: "60", displayAnswer: "60", explain: "5 × 12 = 60 inches." },
+          { type: "number", prompt: "Convert 42 feet to yards (1 yd = 3 ft).", placeholder: "e.g., 12", answer: "14", displayAnswer: "14", explain: "42 ÷ 3 = 14 yards." },
+          { type: "number", prompt: "Convert 3.5 pounds to ounces (1 lb = 16 oz).", placeholder: "e.g., 48", answer: "56", displayAnswer: "56", explain: "3.5 × 16 = 56 ounces." },
+          { type: "number", prompt: "Convert 6,000 pounds to tons (1 T = 2,000 lb).", placeholder: "e.g., 2", answer: "3", displayAnswer: "3", explain: "6,000 ÷ 2,000 = 3 tons." },
+          { type: "number", prompt: "Convert 3 gallons to quarts (1 gal = 4 qt).", placeholder: "e.g., 8", answer: "12", displayAnswer: "12", explain: "3 × 4 = 12 quarts." },
+          { type: "number", prompt: "Convert 10 pints to cups (1 pt = 2 c).", placeholder: "e.g., 16", answer: "20", displayAnswer: "20", explain: "10 × 2 = 20 cups." },
+          { type: "number", prompt: "Convert 4.2 kilometers to meters (1 km = 1,000 m).", placeholder: "e.g., 420", answer: "4200", displayAnswer: "4,200", explain: "4.2 × 1,000 = 4,200 meters." },
+          { type: "number", prompt: "Convert 350 centimeters to meters (1 m = 100 cm).", placeholder: "e.g., 35", answer: "3.5", displayAnswer: "3.5", explain: "350 ÷ 100 = 3.5 meters." },
+          { type: "number", prompt: "Convert 2,750 grams to kilograms (1 kg = 1,000 g).", placeholder: "e.g., 27.5", answer: "2.75", displayAnswer: "2.75", explain: "2,750 ÷ 1,000 = 2.75 kilograms." },
+          { type: "number", prompt: "Convert 1.8 liters to milliliters (1 L = 1,000 mL).", placeholder: "e.g., 180", answer: "1800", displayAnswer: "1,800", explain: "1.8 × 1,000 = 1,800 milliliters." },
+          { type: "symbol", prompt: "Compare using <, >, or = : 450 mm ___ 45 cm", placeholder: "e.g., >", answer: "=", displayAnswer: "=", explain: "45 cm × 10 = 450 mm, so they are equal." },
+          { type: "number", prompt: "How many minutes are in 3 hours 25 minutes?", placeholder: "e.g., 180", answer: "205", displayAnswer: "205", explain: "3 × 60 = 180; 180 + 25 = 205 minutes." },
+          { type: "number", prompt: "A movie starts at 2:40 P.M. and ends at 4:25 P.M. How many total minutes long is the movie?", placeholder: "e.g., 90", answer: "105", displayAnswer: "105", explain: "1 hour 45 minutes = 60 + 45 = 105 minutes." },
+          { type: "number", prompt: "Word Problem: A pitcher holds 2.5 liters of juice. How many 250-milliliter glasses can be filled completely?", placeholder: "e.g., 8", answer: "10", displayAnswer: "10", explain: "2.5 L = 2,500 mL. 2,500 ÷ 250 = 10 glasses." }
+        ]
+      },
+      {
+        num: 9,
+        icon: "🔺",
+        title: "Geometry: Angles and Polygons",
+        subtitle: "Angles, triangles, quadrilaterals, polygons & transformations",
+        vocab: [
+          { term: "Acute Angle", def: "An angle that measures greater than 0° and less than 90°." },
+          { term: "Obtuse Angle", def: "An angle that measures greater than 90° and less than 180°." },
+          { term: "Complementary Angles", def: "Two angles whose measures have a sum of 90°." },
+          { term: "Supplementary Angles", def: "Two angles whose measures have a sum of 180°." },
+          { term: "Congruent Figures", def: "Figures that have the exact same shape and the exact same size." },
+          { term: "Regular Polygon", def: "A polygon in which all sides are congruent and all angles are congruent." }
+        ],
+        questions: [
+          { type: "text", prompt: "Classify an angle that measures 132° (Acute, Right, Obtuse, or Straight).", placeholder: "e.g., Acute", answer: "obtuse", displayAnswer: "Obtuse", explain: "132° is between 90° and 180°, so it is an obtuse angle." },
+          { type: "number", prompt: "Two angles are complementary. If one angle measures 38°, what is the measure of the other angle in degrees?", placeholder: "e.g., 45", answer: "52", displayAnswer: "52", explain: "90° − 38° = 52°." },
+          { type: "number", prompt: "Two angles are supplementary. If one angle measures 115°, what is the measure of the other angle in degrees?", placeholder: "e.g., 55", answer: "65", displayAnswer: "65", explain: "180° − 115° = 65°." },
+          { type: "number", prompt: "Two angles of a triangle measure 48° and 74°. Find the measure of the third angle in degrees.", placeholder: "e.g., 60", answer: "58", displayAnswer: "58", explain: "180° − (48° + 74°) = 180° − 122° = 58°." },
+          { type: "text", prompt: "A triangle has side lengths 7 cm, 7 cm, and 10 cm. Classify it by its sides (Equilateral, Isosceles, or Scalene).", placeholder: "e.g., Scalene", answer: "isosceles", displayAnswer: "Isosceles", explain: "It has two congruent sides (7 cm and 7 cm), making it isosceles." },
+          { type: "number", prompt: "Find the missing angle in a quadrilateral if the other three angles measure 95°, 85°, and 110°.", placeholder: "e.g., 80", answer: "70", displayAnswer: "70", explain: "The angles of a quadrilateral sum to 360°. 360° − (95° + 85° + 110°) = 70°." },
+          { type: "number", prompt: "How many sides does a regular octagon have?", placeholder: "e.g., 6", answer: "8", displayAnswer: "8", explain: "An octagon is an 8-sided polygon." },
+          { type: "number", prompt: "Two vertical angles are formed by intersecting lines. If one measures 63°, what does the opposite vertical angle measure?", placeholder: "e.g., 117", answer: "63", displayAnswer: "63", explain: "Vertical angles are congruent, so it also measures 63°." },
+          { type: "text", prompt: "A quadrilateral has only ONE pair of parallel sides. What is its most specific name?", placeholder: "e.g., Rhombus", answer: "trapezoid", displayAnswer: "Trapezoid", explain: "A trapezoid is defined as a quadrilateral with exactly one pair of parallel sides." },
+          { type: "number", prompt: "A regular hexagon has a perimeter of 54 cm. What is the length of one side in cm?", placeholder: "e.g., 7", answer: "9", displayAnswer: "9", explain: "A hexagon has 6 equal sides: 54 ÷ 6 = 9 cm." },
+          { type: "text", prompt: "Which transformation slides a figure from one position to another without turning it (Translation, Reflection, or Rotation)?", placeholder: "e.g., Rotation", answer: "translation", displayAnswer: "Translation", explain: "A translation is a slide." },
+          { type: "number", prompt: "How many lines of symmetry does a rectangle (that is not a square) have?", placeholder: "e.g., 4", answer: "2", displayAnswer: "2", explain: "A non-square rectangle has 2 lines of symmetry (horizontal and vertical)." },
+          { type: "number", prompt: "In an equilateral triangle, what is the measure of each interior angle in degrees?", placeholder: "e.g., 45", answer: "60", displayAnswer: "60", explain: "180° ÷ 3 = 60°." },
+          { type: "number", prompt: "Word Problem: A roof truss forms an isosceles triangle with a top vertex angle of 100°. Find the measure of each base angle.", placeholder: "e.g., 50", answer: "40", displayAnswer: "40", explain: "(180° − 100°) ÷ 2 = 80° ÷ 2 = 40°." }
+        ]
+      },
+      {
+        num: 10,
+        icon: "📦",
+        title: "Measurement: Perimeter, Area, and Volume",
+        subtitle: "Parallelograms, triangles, circles, surface area & volume",
+        vocab: [
+          { term: "Circumference", def: "The distance around a circle." },
+          { term: "Diameter", def: "The distance across a circle through its center (twice the radius)." },
+          { term: "Radius", def: "The distance from the center of a circle to any point on the circle." },
+          { term: "Pi (π)", def: "The ratio of a circle's circumference to its diameter, approximately 3.14." },
+          { term: "Volume", def: "The amount of space inside a three-dimensional figure, measured in cubic units." },
+          { term: "Surface Area", def: "The sum of the areas of all the surfaces (faces) of a three-dimensional figure." }
+        ],
+        questions: [
+          { type: "number", prompt: "Find the area of a parallelogram with base 14 m and height 6 m (A = bh).", placeholder: "e.g., 40", answer: "84", displayAnswer: "84", explain: "A = 14 × 6 = 84 square meters." },
+          { type: "number", prompt: "Find the area of a triangle with base 12 cm and height 9 cm (A = ½bh).", placeholder: "e.g., 72", answer: "54", displayAnswer: "54", explain: "A = 1/2 × 12 × 9 = 54 square centimeters." },
+          { type: "number", prompt: "A circle has a radius of 7 in. What is its diameter in inches?", placeholder: "e.g., 10", answer: "14", displayAnswer: "14", explain: "d = 2r = 2 × 7 = 14 inches." },
+          { type: "number", prompt: "Using π ≈ 3.14, find the circumference of a circle with diameter 10 cm (C = πd).", placeholder: "e.g., 25.4", answer: "31.4", displayAnswer: "31.4", explain: "C = 3.14 × 10 = 31.4 cm." },
+          { type: "number", prompt: "Using π ≈ 3.14, find the area of a circle with radius 5 ft (A = πr²).", placeholder: "e.g., 62.8", answer: "78.5", displayAnswer: "78.5", explain: "A = 3.14 × 5² = 3.14 × 25 = 78.5 square feet." },
+          { type: "number", prompt: "Find the volume of a rectangular prism with length 8 in., width 4 in., and height 5 in. (V = lwh).", placeholder: "e.g., 120", answer: "160", displayAnswer: "160", explain: "V = 8 × 4 × 5 = 160 cubic inches." },
+          { type: "number", prompt: "Find the volume of a cube whose edges each measure 4 cm (V = s³).", placeholder: "e.g., 48", answer: "64", displayAnswer: "64", explain: "V = 4 × 4 × 4 = 64 cubic centimeters." },
+          { type: "number", prompt: "Find the surface area of a cube with edge length 3 m (SA = 6s²).", placeholder: "e.g., 36", answer: "54", displayAnswer: "54", explain: "Each of the 6 faces has area 3 × 3 = 9. 6 × 9 = 54 square meters." },
+          { type: "number", prompt: "A triangle has an area of 45 sq ft and a base of 10 ft. What is its height in feet?", placeholder: "e.g., 6", answer: "9", displayAnswer: "9", explain: "45 = 1/2 × 10 × h → 45 = 5h → h = 9 feet." },
+          { type: "number", prompt: "Find the surface area of a rectangular box with length 5 cm, width 3 cm, and height 2 cm.", placeholder: "e.g., 48", answer: "62", displayAnswer: "62", explain: "SA = 2(5×3) + 2(5×2) + 2(3×2) = 30 + 20 + 12 = 62 sq cm." },
+          { type: "number", prompt: "Find the area of a trapezoid with bases 6 in. and 10 in., and height 4 in. (A = ½h(b₁ + b₂)).", placeholder: "e.g., 24", answer: "32", displayAnswer: "32", explain: "A = 1/2 × 4 × (6 + 10) = 2 × 16 = 32 sq in." },
+          { type: "number", prompt: "How many faces does a rectangular prism have?", placeholder: "e.g., 4", answer: "6", displayAnswer: "6", explain: "A rectangular prism has 6 rectangular faces." },
+          { type: "number", prompt: "Using π ≈ 3.14, find the circumference of a circular clock with radius 6 in. (C = 2πr).", placeholder: "e.g., 28.26", answer: "37.68", displayAnswer: "37.68", explain: "C = 2 × 3.14 × 6 = 37.68 inches." },
+          { type: "number", prompt: "Word Problem: A fish tank is 20 in. long, 10 in. wide, and 12 in. tall. How many cubic inches of water does it hold when full?", placeholder: "e.g., 1800", answer: "2400", displayAnswer: "2,400", explain: "V = 20 × 10 × 12 = 2,400 cubic inches." }
+        ]
+      },
+      {
+        num: 11,
+        icon: "🌡️",
+        title: "Integers and Transformations",
+        subtitle: "Integers, absolute value, integer operations & coordinate plane",
+        vocab: [
+          { term: "Integer", def: "Any positive whole number, its negative counterpart, or zero (..., -2, -1, 0, 1, 2, ...)." },
+          { term: "Opposites", def: "Two numbers that are the same distance from 0 on a number line, on opposite sides." },
+          { term: "Absolute Value", def: "The distance a number is from 0 on a number line (always positive or zero)." },
+          { term: "Quadrant", def: "One of the four regions into which the x-axis and y-axis separate the coordinate plane." },
+          { term: "Ordered Pair", def: "A pair of numbers (x, y) used to locate a point on a coordinate plane." },
+          { term: "Origin", def: "The point (0, 0) where the x-axis and y-axis intersect." }
+        ],
+        questions: [
+          { type: "number", prompt: "Write an integer to represent a bank withdrawal of $55.", placeholder: "e.g., -20", answer: "-55", displayAnswer: "-55", explain: "A withdrawal decreases your balance, so it is represented by −55." },
+          { type: "number", prompt: "Evaluate: |−19| + |6|", placeholder: "e.g., 13", answer: "25", displayAnswer: "25", explain: "|−19| = 19 and |6| = 6. 19 + 6 = 25." },
+          { type: "symbol", prompt: "Compare using <, >, or = : −12 ___ −7", placeholder: "e.g., =", answer: "<", displayAnswer: "<", explain: "−12 is farther to the left on a number line than −7, so −12 < −7." },
+          { type: "number", prompt: "Add: −8 + (−5)", placeholder: "e.g., -3", answer: "-13", displayAnswer: "-13", explain: "Same signs: add the absolute values (8 + 5 = 13) and keep the negative sign → −13." },
+          { type: "number", prompt: "Add: −14 + 9", placeholder: "e.g., 5", answer: "-5", displayAnswer: "-5", explain: "Different signs: 14 − 9 = 5, and keep the sign of −14 → −5." },
+          { type: "number", prompt: "Subtract: 6 − 13", placeholder: "e.g., 7", answer: "-7", displayAnswer: "-7", explain: "6 + (−13) = −7." },
+          { type: "number", prompt: "Subtract: −9 − (−4)", placeholder: "e.g., -13", answer: "-5", displayAnswer: "-5", explain: "Subtracting −4 is the same as adding +4: −9 + 4 = −5." },
+          { type: "number", prompt: "Multiply: −7 × 6", placeholder: "e.g., 42", answer: "-42", displayAnswer: "-42", explain: "A negative times a positive is negative → −42." },
+          { type: "number", prompt: "Multiply: −8 × (−5)", placeholder: "e.g., -40", answer: "40", displayAnswer: "40", explain: "A negative times a negative is positive → 40." },
+          { type: "number", prompt: "Divide: −48 ÷ (−6)", placeholder: "e.g., -8", answer: "8", displayAnswer: "8", explain: "A negative divided by a negative is positive → 8." },
+          { type: "text", prompt: "In which quadrant is the point (−4, 7) located? (I, II, III, or IV)", placeholder: "e.g., I", answer: "ii", displayAnswer: "Quadrant II", explain: "Negative x and positive y puts (−4, 7) in Quadrant II." },
+          { type: "text", prompt: "In which quadrant is the point (5, −3) located? (I, II, III, or IV)", placeholder: "e.g., III", answer: "iv", displayAnswer: "Quadrant IV", explain: "Positive x and negative y puts (5, −3) in Quadrant IV." },
+          { type: "text", prompt: "What are the coordinates of (−2, 6) after a reflection across the x-axis?", placeholder: "e.g., (4, -1)", answer: "(-2,-6)", displayAnswer: "(-2, -6)", explain: "Reflecting across the x-axis keeps x the same and takes the opposite of y → (−2, −6)." },
+          { type: "number", prompt: "Word Problem: A submarine is at −240 ft. It rises 85 ft, then dives 110 ft. What integer represents its final depth?", placeholder: "e.g., -180", answer: "-265", displayAnswer: "-265", explain: "−240 + 85 = −155; −155 − 110 = −265 feet." }
+        ]
+      },
+      {
+        num: 12,
+        icon: "⚖️",
+        title: "Introduction to Algebra: Equations and Inequalities",
+        subtitle: "Distributive property, simplifying expressions, equations & inequalities",
+        vocab: [
+          { term: "Term", def: "Each part of an algebraic expression separated by a plus or minus sign." },
+          { term: "Coefficient", def: "The numerical factor of a term that contains a variable." },
+          { term: "Like Terms", def: "Terms that contain the exact same variables raised to the same powers." },
+          { term: "Distributive Property", def: "To multiply a sum by a number, multiply each addend by the number outside the parentheses: a(b + c) = ab + ac." },
+          { term: "Inverse Operations", def: "Operations that undo each other, such as addition and subtraction or multiplication and division." },
+          { term: "Inequality", def: "A mathematical sentence that compares quantities using <, >, ≤, or ≥." }
+        ],
+        questions: [
+          { type: "text", prompt: "Use the Distributive Property to expand: 4(x + 7)", placeholder: "e.g., 2x + 6", answer: "4x+28", displayAnswer: "4x + 28", explain: "4(x) + 4(7) = 4x + 28." },
+          { type: "text", prompt: "Simplify by combining like terms: 6y + 5 + 3y − 2", placeholder: "e.g., 4y + 1", answer: "9y+3", displayAnswer: "9y + 3", explain: "(6y + 3y) + (5 − 2) = 9y + 3." },
+          { type: "number", prompt: "What is the coefficient of m in the expression 11m − 4?", placeholder: "e.g., 4", answer: "11", displayAnswer: "11", explain: "11 is the number multiplying the variable m." },
+          { type: "number", prompt: "Solve: x + 17 = 42. What is x?", placeholder: "e.g., 18", answer: "25", displayAnswer: "25", explain: "Subtract 17 from both sides: 42 − 17 = 25." },
+          { type: "number", prompt: "Solve: n − 14 = 29. What is n?", placeholder: "e.g., 15", answer: "43", displayAnswer: "43", explain: "Add 14 to both sides: 29 + 14 = 43." },
+          { type: "number", prompt: "Solve: 8k = 96. What is k?", placeholder: "e.g., 10", answer: "12", displayAnswer: "12", explain: "Divide both sides by 8: 96 ÷ 8 = 12." },
+          { type: "number", prompt: `Solve: ${f("w", 6)} = 9. What is w?`, placeholder: "e.g., 36", answer: "54", displayAnswer: "54", explain: "Multiply both sides by 6: 9 × 6 = 54." },
+          { type: "number", prompt: "Solve the two-step equation: 3x + 5 = 26. What is x?", placeholder: "e.g., 4", answer: "7", displayAnswer: "7", explain: "Subtract 5: 3x = 21. Divide by 3: x = 7." },
+          { type: "number", prompt: "Solve the two-step equation: 4m − 9 = 23. What is m?", placeholder: "e.g., 5", answer: "8", displayAnswer: "8", explain: "Add 9: 4m = 32. Divide by 4: m = 8." },
+          { type: "text", prompt: "Write an inequality for: 'You must be at least 48 inches tall (h) to ride.'", placeholder: "e.g., h < 36", answer: "h>=48", displayAnswer: "h ≥ 48 (or h >= 48)", explain: "'At least' means greater than or equal to: h ≥ 48." },
+          { type: "text", prompt: "Solve the inequality: x + 6 > 15", placeholder: "e.g., x < 4", answer: "x>9", displayAnswer: "x > 9", explain: "Subtract 6 from both sides: x > 9." },
+          { type: "text", prompt: "Solve the inequality: 5y ≤ 35", placeholder: "e.g., y >= 2", answer: "y<=7", displayAnswer: "y ≤ 7 (or y <= 7)", explain: "Divide both sides by 5: y ≤ 7." },
+          { type: "text", prompt: "Factor the expression using the GCF: 12x + 18", placeholder: "e.g., 3(2x + 5)", answer: "6(2x+3)", displayAnswer: "6(2x + 3)", explain: "The GCF of 12 and 18 is 6 → 6(2x + 3)." },
+          { type: "number", prompt: "Word Problem: A gym charges a $25 joining fee plus $15 per month. If Sam paid $115 total, for how many months did he join?", placeholder: "e.g., 4", answer: "6", displayAnswer: "6", explain: "15m + 25 = 115 → 15m = 90 → m = 6 months." }
+        ]
+      }
+    ];
+
+    // =========================================================================
+    // STATE & VIEW HELPERS
+    // =========================================================================
+    const appId = typeof __app_id !== "undefined" ? __app_id : "glencoe-course1-suite";
+    let auth = null;
+    let db = null;
+    let firebaseAvailable = false;
+
+    try {
+      if (typeof __firebase_config !== "undefined" && __firebase_config) {
+        const parsedConfig = typeof __firebase_config === "string"
+          ? JSON.parse(__firebase_config)
+          : __firebase_config;
+        if (parsedConfig && parsedConfig.apiKey) {
+          const fbApp = initializeApp(parsedConfig);
+          auth = getAuth(fbApp);
+          db = getFirestore(fbApp);
+          firebaseAvailable = true;
+        }
+      }
+    } catch (_) {
+      firebaseAvailable = false;
+    }
+
+    let currentUser = null;
+    let authMode = "signin";
+
+    const appState = {
+      activeChapterNum: null,
+      currentIndex: 0,
+      defBank: [],
+      questions: [],
+      userAnswers: {},
+      results: {},
+      inProgress: {},
+      completedHistory: []
+    };
+
+    const viewAuth = document.getElementById("view-auth");
+    const viewHub = document.getElementById("view-hub");
+    const viewTest = document.getElementById("view-test");
+    const viewResults = document.getElementById("view-results");
+    const btnAllChapters = document.getElementById("btn-all-chapters");
+
+    function showView(name) {
+      [viewAuth, viewHub, viewTest, viewResults].forEach(el => el.classList.add("hidden"));
+      if (name === "auth") {
+        viewAuth.classList.remove("hidden");
+      } else if (name === "hub") {
+        viewHub.classList.remove("hidden");
+        btnAllChapters.classList.add("hidden");
+      } else if (name === "test") {
+        viewTest.classList.remove("hidden");
+        btnAllChapters.classList.remove("hidden");
+      } else if (name === "results") {
+        viewResults.classList.remove("hidden");
+        btnAllChapters.classList.remove("hidden");
+      }
+    }
+
+    function shuffleArray(arr) {
+      const copy = [...arr];
+      for (let i = copy.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [copy[i], copy[j]] = [copy[j], copy[i]];
+      }
+      return copy;
+    }
+
+    function buildChapterSession(chNum, savedSession) {
+      const ch = CHAPTERS.find(c => c.num === chNum);
+      if (!ch) return;
+
+      const letters = ["A", "B", "C", "D", "E", "F"];
+      let orderedDefs;
+
+      if (savedSession && Array.isArray(savedSession.defOrder) && savedSession.defOrder.length === 6) {
+        orderedDefs = savedSession.defOrder.map(idx => ch.vocab[idx]);
+      } else {
+        const indices = shuffleArray([0, 1, 2, 3, 4, 5]);
+        orderedDefs = indices.map(idx => ch.vocab[idx]);
+        appState.inProgress[chNum] = {
+          ...(savedSession || {}),
+          defOrder: indices
+        };
+      }
+
+      const defBank = orderedDefs.map((item, i) => ({
+        letter: letters[i],
+        term: item.term,
+        def: item.def
+      }));
+
+      const vocabQuestions = ch.vocab.map((vItem, idx) => {
+        const matchedBank = defBank.find(d => d.term === vItem.term);
+        return {
+          num: idx + 1,
+          isVocab: true,
+          type: "vocab",
+          prompt: `Match the vocabulary term to its definition from the Reference Bank below:<div class="vocab-term-highlight">${vItem.term}</div>`,
+          answer: matchedBank.letter,
+          displayAnswer: `${matchedBank.letter} — ${vItem.def}`,
+          explain: `<strong>${vItem.term}:</strong> ${vItem.def}`
+        };
+      });
+
+      const skillQuestions = ch.questions.map((qItem, idx) => ({
+        num: idx + 7,
+        isVocab: false,
+        ...qItem
+      }));
+
+      appState.activeChapterNum = chNum;
+      appState.defBank = defBank;
+      appState.questions = [...vocabQuestions, ...skillQuestions];
+      appState.currentIndex = savedSession?.currentIndex || 0;
+      appState.userAnswers = { ...(savedSession?.userAnswers || {}) };
+      appState.results = { ...(savedSession?.results || {}) };
+    }
+
+    function renderHub() {
+      const grid = document.getElementById("chapter-grid");
+      grid.innerHTML = CHAPTERS.map(ch => {
+        const prog = appState.inProgress[ch.num];
+        const answeredCount = prog ? Object.keys(prog.results || {}).length : 0;
+        const pastAttempts = (appState.completedHistory || []).filter(h => h.chapterNum === ch.num);
+        const bestScore = pastAttempts.length > 0
+          ? Math.max(...pastAttempts.map(a => a.pct))
+          : null;
+
+        let statusHtml = `<span class="ch-status-pill">Not Started</span>`;
+        if (answeredCount > 0) {
+          statusHtml = `<span class="ch-status-pill prog">In Progress: ${answeredCount}/20</span>`;
+        } else if (bestScore !== null) {
+          statusHtml = `<span class="ch-status-pill done">Best: ${bestScore}%</span>`;
+        }
+
+        return `
+          <button type="button" class="ch-card" data-ch="${ch.num}">
+            <div class="ch-card-top">
+              <span class="ch-num-pill">${ch.icon} Chapter ${ch.num}</span>
+              ${statusHtml}
+            </div>
+            <div class="ch-title">${ch.title}</div>
+            <div class="ch-sub">${ch.subtitle}</div>
+          </button>
+        `;
+      }).join("");
+
+      grid.querySelectorAll(".ch-card").forEach(card => {
+        card.addEventListener("click", () => {
+          const chNum = parseInt(card.getAttribute("data-ch"), 10);
+          buildChapterSession(chNum, appState.inProgress[chNum] || null);
+          showView("test");
+          renderQuestion();
+        });
+      });
+    }
+
+    function renderQuestion() {
+      const ch = CHAPTERS.find(c => c.num === appState.activeChapterNum);
+      const idx = appState.currentIndex;
+      const q = appState.questions[idx];
+      const pct = Math.round(((idx + 1) / 20) * 100);
+
+      document.getElementById("test-chapter-badge").textContent = `${ch.icon} Chapter ${ch.num}: ${ch.title}`;
+      const typeBadge = document.getElementById("test-type-badge");
+      if (q.isVocab) {
+        typeBadge.textContent = "📚 Vocabulary (1–6)";
+        typeBadge.className = "type-badge vocab";
+      } else {
+        typeBadge.textContent = `✏️ Chapter Skill (${q.num}/20)`;
+        typeBadge.className = "type-badge skill";
+      }
+
+      document.getElementById("progress-label").textContent = `Question ${idx + 1} of 20`;
+      document.getElementById("progress-pct").textContent = `${pct}%`;
+      document.getElementById("progress-fill").style.width = `${pct}%`;
+
+      // Render 1-20 Pill Strip
+      const pillStrip = document.getElementById("pill-strip");
+      pillStrip.innerHTML = appState.questions.map((item, i) => {
+        const res = appState.results[i];
+        const statusCls = res ? res.status : "";
+        const activeCls = i === idx ? "active" : "";
+        return `<button type="button" class="q-pill ${statusCls} ${activeCls}" data-idx="${i}">${item.num}</button>`;
+      }).join("");
+
+      pillStrip.querySelectorAll(".q-pill").forEach(pill => {
+        pill.addEventListener("click", () => {
+          saveCurrentInputOnly();
+          appState.currentIndex = parseInt(pill.getAttribute("data-idx"), 10);
+          saveActiveProgress();
+          renderQuestion();
+        });
+      });
+
+      // Question Prompt
+      document.getElementById("question-prompt").innerHTML = `${q.num}. ${q.prompt}`;
+
+      // Vocabulary Definition Bank (Questions 1-6)
+      const defBankBox = document.getElementById("def-bank-box");
+      if (q.isVocab) {
+        defBankBox.classList.remove("hidden");
+        document.getElementById("def-list").innerHTML = appState.defBank.map(d => `
+          <div class="def-item">
+            <span class="def-letter">${d.letter}</span>
+            <span>${d.def}</span>
+          </div>
+        `).join("");
+      } else {
+        defBankBox.classList.add("hidden");
+      }
+
+      // Input Control
+      const answerArea = document.getElementById("answer-area");
+      const savedVal = appState.userAnswers[idx] || "";
+
+      if (q.isVocab) {
+        answerArea.innerHTML = `
+          <select id="answer-input" class="answer-input" aria-label="Select matching definition letter">
+            <option value="">-- Choose Definition Letter (A–F) --</option>
+            ${appState.defBank.map(d => `
+              <option value="${d.letter}" ${savedVal === d.letter ? "selected" : ""}>
+                ${d.letter} — ${d.def.slice(0, 58)}${d.def.length > 58 ? "..." : ""}
+              </option>
+            `).join("")}
+          </select>
+          <button type="button" id="btn-check" class="btn btn-check">Check Answer</button>
+        `;
+      } else {
+        answerArea.innerHTML = `
+          <input
+            type="text"
+            id="answer-input"
+            class="answer-input"
+            value="${escapeHtml(savedVal)}"
+            placeholder="${escapeHtml(q.placeholder)}"
+            autocomplete="off"
+          />
+          <button type="button" id="btn-check" class="btn btn-check">Check Answer</button>
+        `;
+      }
+
+      const inputEl = document.getElementById("answer-input");
+      document.getElementById("btn-check").addEventListener("click", handleCheckAnswer);
+      inputEl.addEventListener("keydown", (e) => {
+        if (e.key === "Enter") {
+          e.preventDefault();
+          handleCheckAnswer();
+        }
+      });
+
+      // Feedback Banner
+      renderFeedbackBanner(appState.results[idx] || null);
+
+      // Prev / Next Buttons
+      document.getElementById("btn-prev").disabled = idx === 0;
+      document.getElementById("btn-next").textContent = idx === 19 ? "Finish & View Score ✓" : "Next Question →";
+    }
+
+    // =========================================================================
+    // PERSISTENCE (LOCAL + FIRESTORE)
+    // =========================================================================
+    const LOCAL_ACCOUNTS_KEY = `${appId}_local_accounts_v1`;
+    const LOCAL_SESSION_KEY = `${appId}_active_session_v1`;
+
+    function getLocalAccounts() {
+      try {
+        return JSON.parse(localStorage.getItem(LOCAL_ACCOUNTS_KEY) || "{}");
+      } catch (_) {
+        return {};
+      }
+    }
+
+    function saveLocalAccounts(accounts) {
+      try {
+        localStorage.setItem(LOCAL_ACCOUNTS_KEY, JSON.stringify(accounts));
+      } catch (_) {}
+    }
+
+    function encodeLocalSecret(pw) {
+      return btoa(unescape(encodeURIComponent(`glencoe_${pw}_salt`)));
+    }
+
+    function userProgressStorageKey(uid) {
+      return `${appId}_progress_${uid}`;
+    }
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function saveCurrentInputOnly() {
+      const inputEl = document.getElementById("answer-input");
+      if (inputEl && appState.activeChapterNum !== null) {
+        appState.userAnswers[appState.currentIndex] = inputEl.value;
+      }
+    }
+
+    async function loadUserData(user) {
+      if (!user) return;
+      try {
+        const localRaw = localStorage.getItem(userProgressStorageKey(user.uid));
+        if (localRaw) {
+          const parsed = JSON.parse(localRaw);
+          appState.inProgress = parsed.inProgress || {};
+          appState.completedHistory = parsed.completedHistory || [];
+        } else {
+          appState.inProgress = {};
+          appState.completedHistory = [];
+        }
+      } catch (_) {
+        appState.inProgress = {};
+        appState.completedHistory = [];
+      }
+
+      if (firebaseAvailable && db && !user.isLocalFallback) {
+        try {
+          const snap = await getDoc(doc(db, "artifacts", appId, "users", user.uid, "progress", "summary"));
+          if (snap.exists()) {
+            const data = snap.data();
+            appState.inProgress = data.inProgress || appState.inProgress;
+            appState.completedHistory = data.completedHistory || appState.completedHistory;
+            localStorage.setItem(userProgressStorageKey(user.uid), JSON.stringify({
+              inProgress: appState.inProgress,
+              completedHistory: appState.completedHistory
+            }));
+          }
+        } catch (_) {}
+      }
+    }
+
+    async function persistUserData() {
+      if (!currentUser) return;
+      const syncBadge = document.getElementById("user-sync-badge");
+      if (syncBadge) syncBadge.textContent = "⏳ Saving...";
+
+      const payload = {
+        inProgress: appState.inProgress,
+        completedHistory: appState.completedHistory,
+        updatedAt: new Date().toISOString()
+      };
+
+      try {
+        localStorage.setItem(userProgressStorageKey(currentUser.uid), JSON.stringify(payload));
+      } catch (_) {}
+
+      if (firebaseAvailable && db && !currentUser.isLocalFallback) {
+        try {
+          await setDoc(doc(db, "artifacts", appId, "users", currentUser.uid, "progress", "summary"), payload);
+        } catch (_) {}
+      }
+
+      if (syncBadge) {
+        setTimeout(() => {
+          syncBadge.textContent = `☁ ${currentUser.displayName || currentUser.email}`;
+        }, 250);
+      }
+    }
+
+    function saveActiveProgress() {
+      if (!currentUser || appState.activeChapterNum === null) return;
+      const chNum = appState.activeChapterNum;
+      const existingDefOrder = appState.inProgress[chNum]?.defOrder || [];
+      appState.inProgress[chNum] = {
+        currentIndex: appState.currentIndex,
+        defOrder: existingDefOrder,
+        userAnswers: { ...appState.userAnswers },
+        results: { ...appState.results },
+        updatedAt: new Date().toLocaleString()
+      };
+      persistUserData();
+    }
+
+    // =========================================================================
+    // SMART GRADING ENGINE
+    // =========================================================================
+    function gcd(a, b) {
+      a = Math.abs(a);
+      b = Math.abs(b);
+      while (b !== 0) {
+        const t = b;
+        b = a % b;
+        a = t;
+      }
+      return a || 1;
+    }
+
+    function parseFractionInput(raw) {
+      const cleaned = raw.trim().replace(/\s+/g, " ");
+      if (!cleaned) return null;
+
+      const mixedMatch = cleaned.match(/^(-?\d+)\s+(\d+)\s*\/\s*(\d+)$/);
+      if (mixedMatch) {
+        const whole = parseInt(mixedMatch[1], 10);
+        const num = parseInt(mixedMatch[2], 10);
+        const den = parseInt(mixedMatch[3], 10);
+        if (den === 0) return null;
+        const sign = whole < 0 ? -1 : 1;
+        const totalNum = sign * (Math.abs(whole) * den + num);
+        const isSimplified = num < den && gcd(num, den) === 1;
+        return { value: totalNum / den, isSimplified, isImproper: num >= den };
+      }
+
+      const fracMatch = cleaned.match(/^(-?\d+)\s*\/\s*(\d+)$/);
+      if (fracMatch) {
+        const num = parseInt(fracMatch[1], 10);
+        const den = parseInt(fracMatch[2], 10);
+        if (den === 0) return null;
+        const isImproper = Math.abs(num) >= den && den !== 1;
+        const isSimplified = gcd(num, den) === 1 && !isImproper;
+        return { value: num / den, isSimplified, isImproper };
+      }
+
+      if (/^-?\d+(\.\d+)?$/.test(cleaned)) {
+        return { value: parseFloat(cleaned), isSimplified: true, isImproper: false };
+      }
+
+      return null;
+    }
+
+    function normalizeCompact(str) {
+      return str.trim().toLowerCase().replace(/\s+/g, "").replace(/×/g, "*").replace(/−/g, "-");
+    }
+
+    function handleCheckAnswer() {
+      const idx = appState.currentIndex;
+      const q = appState.questions[idx];
+      const inputEl = document.getElementById("answer-input");
+      if (!inputEl) return;
+
+      const rawVal = inputEl.value.trim();
+      appState.userAnswers[idx] = rawVal;
+
+      if (!rawVal) {
+        renderFeedbackBanner({
+          status: "unsimplified",
+          title: "✏️ Enter an answer first",
+          body: q.isVocab
+            ? "Choose a matching definition letter (A–F) from the dropdown above."
+            : "Type your answer in the box before clicking Check Answer."
+        });
+        return;
+      }
+
+      let outcome;
+
+      if (q.type === "vocab") {
+        const chosen = rawVal.toUpperCase();
+        if (chosen === q.answer) {
+          outcome = { status: "correct", title: "✅ Correct!", body: q.explain };
+        } else {
+          outcome = {
+            status: "incorrect",
+            title: `❌ Not quite — the correct match is ${q.answer}`,
+            body: q.explain
+          };
+        }
+      } else if (q.type === "fraction") {
+        const userParsed = parseFractionInput(rawVal);
+        const targetParsed = parseFractionInput(q.answer);
+
+        if (userParsed && targetParsed && Math.abs(userParsed.value - targetParsed.value) < 1e-6) {
+          if (!userParsed.isSimplified && q.answer.includes("/")) {
+            outcome = {
+              status: "unsimplified",
+              title: "⚠️ Equivalent value — please simplify!",
+              body: userParsed.isImproper
+                ? "Your fraction has the right value, but write it as a simplified mixed number (or whole number) in lowest terms."
+                : "Your fraction has the right value, but it is not in simplest form yet. Divide the numerator and denominator by their GCF!"
+            };
+          } else {
+            outcome = { status: "correct", title: "✅ Correct!", body: q.explain };
+          }
+        } else {
+          outcome = {
+            status: "incorrect",
+            title: `❌ Incorrect — Correct Answer: ${q.displayAnswer}`,
+            body: q.explain
+          };
+        }
+      } else if (q.type === "number") {
+        const cleanedNum = parseFloat(rawVal.replace(/[$,]/g, ""));
+        const targetNum = parseFloat(String(q.answer).replace(/[$,]/g, ""));
+        if (!Number.isNaN(cleanedNum) && Math.abs(cleanedNum - targetNum) < 1e-6) {
+          outcome = { status: "correct", title: "✅ Correct!", body: q.explain };
+        } else {
+          outcome = {
+            status: "incorrect",
+            title: `❌ Incorrect — Correct Answer: ${q.displayAnswer}`,
+            body: q.explain
+          };
+        }
+      } else if (q.type === "percent") {
+        const uClean = rawVal.replace(/\s+/g, "").toLowerCase();
+        const tClean = q.answer.replace(/\s+/g, "").toLowerCase();
+        const uNum = parseFloat(uClean.replace("%", ""));
+        const tNum = parseFloat(tClean.replace("%", ""));
+        if (uClean === tClean || (!Number.isNaN(uNum) && Math.abs(uNum - tNum) < 1e-6 && uClean.includes("%"))) {
+          outcome = { status: "correct", title: "✅ Correct!", body: q.explain };
+        } else {
+          outcome = {
+            status: "incorrect",
+            title: `❌ Incorrect — Correct Answer: ${q.displayAnswer}`,
+            body: q.explain
+          };
+        }
+      } else {
+        const uNorm = normalizeCompact(rawVal);
+        const tNorm = normalizeCompact(q.answer);
+        const altNorm = q.type === "symbol" && tNorm === ">=" ? "≥" : q.type === "symbol" && tNorm === "<=" ? "≤" : tNorm;
+        if (uNorm === tNorm || uNorm === altNorm) {
+          outcome = { status: "correct", title: "✅ Correct!", body: q.explain };
+        } else {
+          outcome = {
+            status: "incorrect",
+            title: `❌ Incorrect — Correct Answer: ${q.displayAnswer}`,
+            body: q.explain
+          };
+        }
+      }
+
+      appState.results[idx] = outcome;
+      saveActiveProgress();
+      renderQuestion();
+    }
+
+    function renderFeedbackBanner(outcome) {
+      const banner = document.getElementById("feedback-banner");
+      if (!outcome) {
+        banner.classList.add("hidden");
+        return;
+      }
+      banner.className = `feedback-banner ${outcome.status}`;
+      document.getElementById("fb-title").textContent = outcome.title;
+      document.getElementById("fb-body").innerHTML = outcome.body;
+      banner.classList.remove("hidden");
+    }
+
+    function handleFinishChapter() {
+      const ch = CHAPTERS.find(c => c.num === appState.activeChapterNum);
+      let correctCount = 0;
+      const breakdown = appState.questions.map((q, i) => {
+        const res = appState.results[i];
+        const isCorrect = res?.status === "correct";
+        if (isCorrect) correctCount++;
+        return {
+          num: q.num,
+          prompt: q.isVocab
+            ? `Vocabulary: ${q.prompt.replace(/<[^>]+>/g, "").trim()}`
+            : q.prompt.replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim(),
+          userAnswer: appState.userAnswers[i] || "(No answer)",
+          correctAnswer: q.displayAnswer,
+          isCorrect,
+          explain: q.explain
+        };
+      });
+
+      const pct = Math.round((correctCount / 20) * 100);
+
+      appState.completedHistory.unshift({
+        id: Date.now(),
+        chapterNum: ch.num,
+        chapterTitle: ch.title,
+        score: correctCount,
+        total: 20,
+        pct,
+        completedAt: new Date().toLocaleString(),
+        breakdown
+      });
+      delete appState.inProgress[ch.num];
+      persistUserData();
+
+      showView("results");
+      document.getElementById("res-pct").textContent = `${pct}%`;
+      document.getElementById("res-frac").textContent = `${correctCount} / 20`;
+      document.getElementById("res-heading").textContent = `Chapter ${ch.num}: ${ch.title} Complete!`;
+
+      let msg = "Review the missed explanations below and click Retake to practice again!";
+      if (pct === 100) msg = "🌟 Incredible! You earned a perfect 100% on this chapter!";
+      else if (pct >= 85) msg = "🎉 Awesome job! You have strong mastery of this chapter!";
+      else if (pct >= 70) msg = "👍 Solid work! Review the questions you missed below to hit 100%.";
+      document.getElementById("res-msg").textContent = msg;
+
+      const missed = breakdown.filter(b => !b.isCorrect);
+      const missedEl = document.getElementById("res-missed");
+      if (missed.length === 0) {
+        missedEl.innerHTML = `<div class="all-correct-banner">🏆 Zero Missed Questions! Your score has been saved to My History.</div>`;
+      } else {
+        missedEl.innerHTML = `
+          <div class="missed-title">📝 Review Missed Questions (${missed.length})</div>
+          ${missed.map(item => `
+            <div class="missed-item">
+              <div style="font-weight:800; color:#991b1b; margin-bottom:4px;">Question ${item.num}: ${item.prompt}</div>
+              <div style="color:#b91c1c;">Your answer: <strong>${escapeHtml(item.userAnswer)}</strong> • Correct answer: <strong>${item.correctAnswer}</strong></div>
+              <div style="color:#475569; margin-top:4px;">${item.explain}</div>
+            </div>
+          `).join("")}
+        `;
+      }
+    }
+
+    function openHistoryModal() {
+      const modal = document.getElementById("history-modal");
+      const body = document.getElementById("history-modal-body");
+      const history = appState.completedHistory || [];
+      const inProgEntries = Object.entries(appState.inProgress || {}).filter(([, val]) => val && Object.keys(val.results || {}).length > 0);
+
+      const uniqueCh = new Set(history.map(h => h.chapterNum)).size;
+      const totalTests = history.length;
+      const avgPct = totalTests > 0
+        ? Math.round(history.reduce((acc, h) => acc + h.pct, 0) / totalTests)
+        : 0;
+
+      let inProgHtml = "";
+      if (inProgEntries.length > 0) {
+        inProgHtml = `
+          <div style="font-size:0.82rem; font-weight:800; color:#92400e; text-transform:uppercase; letter-spacing:0.04em; margin-bottom:8px;">
+            ⏸ In-Progress Chapters
+          </div>
+          <div style="margin-bottom:16px;">
+            ${inProgEntries.map(([chKey, prog]) => {
+              const chNum = parseInt(chKey, 10);
+              const ch = CHAPTERS.find(c => c.num === chNum);
+              const count = Object.keys(prog.results || {}).length;
+              return `
+                <div class="history-entry" style="border-color:#fcd34d; background:#fffbeb;">
+                  <div class="history-entry-head">
+                    <div>
+                      <div class="history-entry-title">${ch?.icon || "📘"} Chapter ${chNum}: ${ch?.title || ""}</div>
+                      <div class="history-entry-meta">${count} / 20 answered • Saved ${prog.updatedAt || ""}</div>
+                    </div>
+                    <div style="display:flex; gap:6px;">
+                      <button type="button" class="btn btn-next btn-sm hist-resume-btn" data-ch="${chNum}">▶ Resume</button>
+                      <button type="button" class="btn btn-prev btn-sm hist-reset-btn" data-ch="${chNum}">Reset</button>
+                    </div>
+                  </div>
+                </div>
+              `;
+            }).join("")}
+          </div>
+        `;
+      }
+
+      const listHtml = history.length === 0
+        ? `<div style="padding:18px; text-align:center; border:1.5px dashed #cbd5e1; border-radius:14px; color:#64748b; font-weight:600;">
+            No completed tests yet! Finish any 20-question chapter test to save your score here.
+          </div>`
+        : history.map((att, idx) => `
+            <div class="history-entry">
+              <div class="history-entry-head">
+                <div>
+                  <div class="history-entry-title">Chapter ${att.chapterNum}: ${att.chapterTitle}</div>
+                  <div class="history-entry-meta">Completed ${att.completedAt}</div>
+                </div>
+                <div style="display:flex; align-items:center; gap:8px;">
+                  <span class="history-badge">${att.score}/${att.total} (${att.pct}%)</span>
+                  <button type="button" class="btn btn-outline-blue btn-sm hist-toggle-btn" data-idx="${idx}">Review</button>
+                </div>
+              </div>
+              <div id="hist-detail-${idx}" class="history-details-box hidden">
+                ${(att.breakdown || []).map(b => `
+                  <div style="padding:6px 8px; border-radius:8px; background:${b.isCorrect ? "#f0fdf4" : "#fef2f2"}; border:1px solid ${b.isCorrect ? "#bbf7d0" : "#fecaca"};">
+                    <strong>Q${b.num}:</strong> ${b.prompt}<br/>
+                    <span>Your answer: <strong>${escapeHtml(b.userAnswer)}</strong> • Correct: <strong>${b.correctAnswer}</strong></span>
+                  </div>
+                `).join("")}
+              </div>
+            </div>
+          `).join("");
+
+      body.innerHTML = `
+        <div class="history-stats-row">
+          <div class="h-stat-card">
+            <div class="h-stat-val">${uniqueCh}/12</div>
+            <div class="h-stat-lbl">Chapters Done</div>
+          </div>
+          <div class="h-stat-card">
+            <div class="h-stat-val">${avgPct}%</div>
+            <div class="h-stat-lbl">Average Score</div>
+          </div>
+          <div class="h-stat-card">
+            <div class="h-stat-val">${totalTests}</div>
+            <div class="h-stat-lbl">Tests Completed</div>
+          </div>
+        </div>
+        ${inProgHtml}
+        <div style="font-size:0.82rem; font-weight:800; color:#1e3a8a; text-transform:uppercase; letter-spacing:0.04em; margin-bottom:8px;">
+          🏆 Completed Test Attempts
+        </div>
+        ${listHtml}
+      `;
+
+      body.querySelectorAll(".hist-resume-btn").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const chNum = parseInt(btn.getAttribute("data-ch"), 10);
+          modal.classList.add("hidden");
+          buildChapterSession(chNum, appState.inProgress[chNum] || null);
+          showView("test");
+          renderQuestion();
+        });
+      });
+
+      body.querySelectorAll(".hist-reset-btn").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const chNum = parseInt(btn.getAttribute("data-ch"), 10);
+          delete appState.inProgress[chNum];
+          persistUserData();
+          renderHub();
+          openHistoryModal();
+        });
+      });
+
+      body.querySelectorAll(".hist-toggle-btn").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const detailEl = document.getElementById(`hist-detail-${btn.getAttribute("data-idx")}`);
+          if (detailEl) detailEl.classList.toggle("hidden");
+        });
+      });
+
+      modal.classList.remove("hidden");
+    }
+
+    // =========================================================================
+    // AUTHENTICATION HANDLERS
+    // =========================================================================
+    const tabSigninBtn = document.getElementById("tab-signin");
+    const tabSignupBtn = document.getElementById("tab-signup");
+    const nameFieldWrap = document.getElementById("name-field-wrap");
+    const inputName = document.getElementById("input-name");
+    const inputEmail = document.getElementById("input-email");
+    const inputPassword = document.getElementById("input-password");
+    const passwordFieldLabel = document.getElementById("password-field-label");
+    const forgotRow = document.getElementById("forgot-row");
+    const backSigninRow = document.getElementById("back-signin-row");
+    const btnAuthSubmit = document.getElementById("btn-auth-submit");
+    const authAlert = document.getElementById("auth-alert");
+
+    function showAuthAlert(msg, type = "error") {
+      authAlert.textContent = msg;
+      authAlert.className = `alert-pill ${type}`;
+      authAlert.classList.remove("hidden");
+    }
+
+    function clearAuthAlert() {
+      authAlert.classList.add("hidden");
+      [inputName, inputEmail, inputPassword].forEach(el => el.classList.remove("input-error"));
+    }
+
+    function setAuthMode(mode) {
+      authMode = mode;
+      clearAuthAlert();
+
+      tabSigninBtn.classList.toggle("active", mode === "signin");
+      tabSignupBtn.classList.toggle("active", mode === "signup");
+
+      if (mode === "signin") {
+        nameFieldWrap.classList.add("hidden");
+        passwordFieldLabel.textContent = "Password";
+        inputPassword.placeholder = "Enter your password";
+        inputPassword.setAttribute("autocomplete", "current-password");
+        forgotRow.classList.remove("hidden");
+        backSigninRow.classList.add("hidden");
+        btnAuthSubmit.textContent = "Sign In to Unlock Tests →";
+      } else if (mode === "signup") {
+        nameFieldWrap.classList.remove("hidden");
+        passwordFieldLabel.textContent = "Create Password (6+ characters)";
+        inputPassword.placeholder = "At least 6 characters";
+        inputPassword.setAttribute("autocomplete", "new-password");
+        forgotRow.classList.add("hidden");
+        backSigninRow.classList.add("hidden");
+        btnAuthSubmit.textContent = "Create Account & Start →";
+        setTimeout(() => inputName.focus(), 30);
+      } else if (mode === "reset") {
+        nameFieldWrap.classList.add("hidden");
+        passwordFieldLabel.textContent = "New Password (6+ characters)";
+        inputPassword.placeholder = "Enter a new password (6+ characters)";
+        inputPassword.setAttribute("autocomplete", "new-password");
+        forgotRow.classList.add("hidden");
+        backSigninRow.classList.remove("hidden");
+        btnAuthSubmit.textContent = "Reset / Update Password →";
+      }
+    }
+
+    function isValidEmail(email) {
+      return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+    }
+
+    function shouldUseLocalFallback(err) {
+      const code = err?.code || "";
+      const msg = (err?.message || "").toLowerCase();
+      return (
+        !firebaseAvailable ||
+        !auth ||
+        code === "auth/operation-not-allowed" ||
+        code === "auth/api-key-not-valid.-please-pass-a-valid-api-key." ||
+        code === "auth/invalid-api-key" ||
+        code === "auth/configuration-not-found" ||
+        code === "auth/network-request-failed" ||
+        code === "auth/internal-error" ||
+        msg.includes("api-key") ||
+        msg.includes("configuration") ||
+        msg.includes("operation-not-allowed")
+      );
+    }
+
+    function friendlyAuthError(err) {
+      const code = err?.code || "";
+      if (code === "auth/email-already-in-use") {
+        return "That email already has an account. Switch to the Sign In tab or reset your password.";
+      }
+      if (code === "auth/invalid-email") {
+        return "Please enter a valid email address (for example, student@example.com).";
+      }
+      if (code === "auth/weak-password") {
+        return "Password must be at least 6 characters long.";
+      }
+      if (code === "auth/invalid-credential" || code === "auth/wrong-password" || code === "auth/user-not-found") {
+        return "Incorrect email or password. Double-check your details or click Create Account.";
+      }
+      if (code === "auth/too-many-requests") {
+        return "Too many attempts. Please wait a moment and try again.";
+      }
+      return err?.message || "Could not complete authentication. Please try again.";
+    }
+
+    async function completeSignInState(userObj) {
+      currentUser = userObj;
+      const heroActions = document.getElementById("hero-auth-actions");
+      const syncBadge = document.getElementById("user-sync-badge");
+      heroActions.classList.remove("hidden");
+      syncBadge.textContent = `☁ ${userObj.displayName || userObj.email}`;
+
+      await loadUserData(userObj);
+      showView("hub");
+      renderHub();
+    }
+
+    tabSigninBtn.addEventListener("click", () => setAuthMode("signin"));
+    tabSignupBtn.addEventListener("click", () => setAuthMode("signup"));
+    document.getElementById("btn-forgot-pw").addEventListener("click", () => setAuthMode("reset"));
+    document.getElementById("btn-back-signin").addEventListener("click", () => setAuthMode("signin"));
+
+    document.getElementById("btn-toggle-pw").addEventListener("click", () => {
+      const isHidden = inputPassword.type === "password";
+      inputPassword.type = isHidden ? "text" : "password";
+      document.getElementById("btn-toggle-pw").textContent = isHidden ? "🙈 Hide" : "👁 Show";
+    });
+
+    document.getElementById("auth-form").addEventListener("submit", async (e) => {
+      e.preventDefault();
+      clearAuthAlert();
+
+      const fullName = inputName.value.trim();
+      const email = inputEmail.value.trim().toLowerCase();
+      const password = inputPassword.value;
+
+      if (authMode === "signup" && !fullName) {
+        inputName.classList.add("input-error");
+        inputName.focus();
+        showAuthAlert("Please enter your Full Name to create your student account.", "error");
+        return;
+      }
+
+      if (!email || !isValidEmail(email)) {
+        inputEmail.classList.add("input-error");
+        inputEmail.focus();
+        showAuthAlert("Please enter a valid email address (for example, student@example.com).", "error");
+        return;
+      }
+
+      if (!password || password.length < 6) {
+        inputPassword.classList.add("input-error");
+        inputPassword.focus();
+        showAuthAlert("Password must be at least 6 characters long.", "error");
+        return;
+      }
+
+      const defaultBtnLabel = btnAuthSubmit.textContent;
+      btnAuthSubmit.disabled = true;
+
+      try {
+        if (authMode === "signup") {
+          btnAuthSubmit.textContent = "⏳ Creating Account...";
+
+          let createdUser = null;
+          if (firebaseAvailable && auth) {
+            try {
+              const cred = await createUserWithEmailAndPassword(auth, email, password);
+              await updateProfile(cred.user, { displayName: fullName });
+              createdUser = {
+                uid: cred.user.uid,
+                email: cred.user.email || email,
+                displayName: fullName,
+                isLocalFallback: false
+              };
+            } catch (fbErr) {
+              if (!shouldUseLocalFallback(fbErr)) {
+                throw fbErr;
+              }
+            }
+          }
+
+          if (!createdUser) {
+            const accounts = getLocalAccounts();
+            if (accounts[email]) {
+              throw { code: "auth/email-already-in-use" };
+            }
+            const localUid = `local_${btoa(email).replace(/[^a-zA-Z0-9]/g, "")}`;
+            accounts[email] = {
+              uid: localUid,
+              email,
+              displayName: fullName,
+              secret: encodeLocalSecret(password),
+              createdAt: new Date().toISOString()
+            };
+            saveLocalAccounts(accounts);
+            createdUser = {
+              uid: localUid,
+              email,
+              displayName: fullName,
+              isLocalFallback: true
+            };
+          }
+
+          const accounts = getLocalAccounts();
+          accounts[email] = {
+            uid: createdUser.uid,
+            email,
+            displayName: fullName,
+            secret: encodeLocalSecret(password),
+            createdAt: new Date().toISOString()
+          };
+          saveLocalAccounts(accounts);
+          localStorage.setItem(LOCAL_SESSION_KEY, JSON.stringify(createdUser));
+
+          await completeSignInState(createdUser);
+        } else if (authMode === "signin") {
+          btnAuthSubmit.textContent = "⏳ Signing In...";
+
+          let signedInUser = null;
+          if (firebaseAvailable && auth) {
+            try {
+              const cred = await signInWithEmailAndPassword(auth, email, password);
+              const accounts = getLocalAccounts();
+              const resolvedName = cred.user.displayName || accounts[email]?.displayName || email.split("@")[0];
+              signedInUser = {
+                uid: cred.user.uid,
+                email: cred.user.email || email,
+                displayName: resolvedName,
+                isLocalFallback: false
+              };
+            } catch (fbErr) {
+              if (!shouldUseLocalFallback(fbErr)) {
+                throw fbErr;
+              }
+            }
+          }
+
+          if (!signedInUser) {
+            const accounts = getLocalAccounts();
+            const record = accounts[email];
+            if (!record || record.secret !== encodeLocalSecret(password)) {
+              throw { code: "auth/invalid-credential" };
+            }
+            signedInUser = {
+              uid: record.uid,
+              email: record.email,
+              displayName: record.displayName,
+              isLocalFallback: true
+            };
+          }
+
+          localStorage.setItem(LOCAL_SESSION_KEY, JSON.stringify(signedInUser));
+          await completeSignInState(signedInUser);
+        } else if (authMode === "reset") {
+          btnAuthSubmit.textContent = "⏳ Updating Password...";
+
+          let firebaseResetSent = false;
+          if (firebaseAvailable && auth) {
+            try {
+              await sendPasswordResetEmail(auth, email);
+              firebaseResetSent = true;
+            } catch (fbErr) {
+              if (!shouldUseLocalFallback(fbErr) && fbErr?.code !== "auth/user-not-found") {
+                throw fbErr;
+              }
+            }
+          }
+
+          const accounts = getLocalAccounts();
+          if (accounts[email]) {
+            accounts[email].secret = encodeLocalSecret(password);
+            saveLocalAccounts(accounts);
+            showAuthAlert(
+              firebaseResetSent
+                ? `Password updated and reset email sent to ${email}! You can sign in now.`
+                : `Password updated for ${email}! You can sign in with your new password now.`,
+              "success"
+            );
+            setTimeout(() => setAuthMode("signin"), 1200);
+          } else if (firebaseResetSent) {
+            showAuthAlert(`Password reset email sent to ${email}! Check your inbox.`, "success");
+            setTimeout(() => setAuthMode("signin"), 1400);
+          } else {
+            throw { code: "auth/user-not-found" };
+          }
+        }
+      } catch (err) {
+        showAuthAlert(friendlyAuthError(err), "error");
+      } finally {
+        btnAuthSubmit.disabled = false;
+        if (!currentUser) {
+          btnAuthSubmit.textContent = defaultBtnLabel;
+        }
+      }
+    });
+
+    (async function initAuthSession() {
+      if (firebaseAvailable && auth) {
+        onAuthStateChanged(auth, async (fbUser) => {
+          if (fbUser && !fbUser.isAnonymous) {
+            const accounts = getLocalAccounts();
+            const email = (fbUser.email || "").toLowerCase();
+            const userObj = {
+              uid: fbUser.uid,
+              email,
+              displayName: fbUser.displayName || accounts[email]?.displayName || email.split("@")[0],
+              isLocalFallback: false
+            };
+            localStorage.setItem(LOCAL_SESSION_KEY, JSON.stringify(userObj));
+            await completeSignInState(userObj);
+            return;
+          }
+
+          try {
+            const savedLocal = JSON.parse(localStorage.getItem(LOCAL_SESSION_KEY) || "null");
+            if (savedLocal && savedLocal.uid && savedLocal.isLocalFallback) {
+              await completeSignInState(savedLocal);
+              return;
+            }
+          } catch (_) {}
+
+          showView("auth");
+        });
+      } else {
+        try {
+          const savedLocal = JSON.parse(localStorage.getItem(LOCAL_SESSION_KEY) || "null");
+          if (savedLocal && savedLocal.uid) {
+            await completeSignInState(savedLocal);
+            return;
+          }
+        } catch (_) {}
+        showView("auth");
+      }
+    })();
+
+    document.getElementById("btn-sign-out").addEventListener("click", async () => {
+      if (appState.activeChapterNum !== null) {
+        saveCurrentInputOnly();
+        saveActiveProgress();
+      }
+      localStorage.removeItem(LOCAL_SESSION_KEY);
+      currentUser = null;
+      appState.activeChapterNum = null;
+      appState.inProgress = {};
+      appState.completedHistory = [];
+
+      document.getElementById("hero-auth-actions").classList.add("hidden");
+      document.getElementById("history-modal").classList.add("hidden");
+      inputPassword.value = "";
+      setAuthMode("signin");
+      showView("auth");
+
+      if (firebaseAvailable && auth) {
+        try {
+          await signOut(auth);
+        } catch (_) {}
+      }
+    });
+
+    // =========================================================================
+    // CHAPTER & TEST NAVIGATION LISTENERS
+    // =========================================================================
+    btnAllChapters.addEventListener("click", () => {
+      if (!currentUser) return;
+      saveCurrentInputOnly();
+      saveActiveProgress();
+      showView("hub");
+      renderHub();
+    });
+
+    document.getElementById("btn-prev").addEventListener("click", () => {
+      if (appState.currentIndex > 0) {
+        saveCurrentInputOnly();
+        appState.currentIndex--;
+        saveActiveProgress();
+        renderQuestion();
+      }
+    });
+
+    document.getElementById("btn-next").addEventListener("click", () => {
+      saveCurrentInputOnly();
+      if (appState.currentIndex < 19) {
+        appState.currentIndex++;
+        saveActiveProgress();
+        renderQuestion();
+      } else {
+        handleFinishChapter();
+      }
+    });
+
+    document.getElementById("btn-retake").addEventListener("click", () => {
+      const chNum = appState.activeChapterNum;
+      delete appState.inProgress[chNum];
+      buildChapterSession(chNum, null);
+      saveActiveProgress();
+      showView("test");
+      renderQuestion();
+    });
+
+    document.getElementById("btn-res-chapters").addEventListener("click", () => {
+      showView("hub");
+      renderHub();
+    });
+
+    document.getElementById("btn-res-history").addEventListener("click", () => {
+      if (currentUser) openHistoryModal();
+    });
+
+    document.getElementById("btn-open-history").addEventListener("click", () => {
+      if (currentUser) openHistoryModal();
+    });
+
+    document.getElementById("close-history-modal").addEventListener("click", () => {
+      document.getElementById("history-modal").classList.add("hidden");
+    });
+
+    document.getElementById("history-modal").addEventListener("click", (e) => {
+      if (e.target.id === "history-modal") {
+        e.target.classList.add("hidden");
+      }
+    });
+  </script>
+</body>
+</html>
